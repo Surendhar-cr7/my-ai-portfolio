@@ -1,7 +1,7 @@
 # My AI Portfolio
 
 [![Portfolio Website](https://img.shields.io/badge/Portfolio_Website-Live-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://surendhar-cr7.github.io/my-ai-portfolio/)
-[![Mini-Project Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://m34cvgcrzackpoy5mhextn.streamlit.app/)
+[![Mini-Project Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-my--ai--portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Surendhar-cr7/my-ai-portfolio)
 
 > End-to-end portfolio of prompt engineering experiments, AI-assisted debugging, verified productivity outputs, and a deployed **Personal Expense Budget Advisor** web application built during the **T.I.M.E. Generative AI Module (Batch TI10)**.
