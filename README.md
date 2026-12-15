@@ -23,4 +23,4 @@
 
 ## Mini-project
 **Personal Expense Budget Advisor** - uploads a month of expenses, categorises them with AI, calculates every number with pandas and gives saving tips.
-Live app: https://m34cvgcrzackpoy5mhextn.streamlit.app/
+Live app: https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/
