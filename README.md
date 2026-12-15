@@ -1,85 +1,55 @@
 # My AI Portfolio
 
-[![Portfolio Website](https://img.shields.io/badge/Portfolio_Website-Live-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://surendhar-cr7.github.io/my-ai-portfolio/)
-[![Mini-Project Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-my--ai--portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Surendhar-cr7/my-ai-portfolio)
-
-> End-to-end portfolio of prompt engineering experiments, AI-assisted debugging, verified productivity outputs, and a deployed **Personal Expense Budget Advisor** web application built during the **T.I.M.E. Generative AI Module (Batch TI10)**.
+**Name:** Surendhar B  
+**Course / Batch:** T.I.M.E. Generative AI Module — Batch TI10  
+**GitHub:** [@Surendhar-cr7](https://github.com/Surendhar-cr7)  
+**Portfolio Website:** [surendhar-cr7.github.io/my-ai-portfolio](https://surendhar-cr7.github.io/my-ai-portfolio/)  
+**Live Mini-Project:** [Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
 
 ---
 
-## Student Profile & Links
+## About This Repository
 
-| Field | Details |
+This repository holds my individual coursework and mini-project for the T.I.M.E. Generative AI Module (Batch TI10). It covers prompt testing, debugging AI-written Python code, checking AI-generated office drafts, and building a working expense tracker app.
+
+---
+
+## Skills Learned
+
+- **Prompt Refinement:** Taking basic prompts, adding clear rules and output formats, and scoring the results before and after.
+- **Debugging AI Code:** Spotting mistakes in AI-generated Python scripts—like a retired Groq model throwing a `404` error—and fixing them.
+- **Fact-Checking AI Outputs:** Generating a summary, an email, and a slide outline, then manually verifying dates, numbers, and wording.
+- **Building a Working AI App:** Combining Python, Streamlit, `pandas`, and the Groq API into a usable expense categoriser.
+- **Testing & Responsible AI:** Running multiple test inputs, logging failures honestly, and keeping math inside `pandas` instead of letting the LLM guess numbers.
+
+---
+
+## Repository Contents
+
+| Folder / File | What Is Inside |
 | :--- | :--- |
-| **Student Name** | Surendhar B |
-| **Course / Batch** | T.I.M.E. Generative AI Module — **Batch TI10** |
-| **GitHub Username** | [@Surendhar-cr7](https://github.com/Surendhar-cr7) |
-| **GitHub Repository** | [https://github.com/Surendhar-cr7/my-ai-portfolio](https://github.com/Surendhar-cr7/my-ai-portfolio) |
-| **Portfolio Website** | [https://surendhar-cr7.github.io/my-ai-portfolio/](https://surendhar-cr7.github.io/my-ai-portfolio/) |
-| **Live Mini-Project** | [https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/) |
+| [1-prompt-templates](1-prompt-templates/prompts.md) | Five tasks comparing my original weak prompt, improved prompt, and checklist scores. |
+| [2-ai-coding](2-ai-coding/) | AI-generated code, the retired model (`404`) bug I ran into, how I traced it, and the fix. |
+| [3-productivity](3-productivity/) | One AI-drafted summary, email, and slide outline, along with notes on what I checked in each. |
+| [4-ai-mini-project](4-ai-mini-project/) | **Personal Expense Budget Advisor**: problem statement, workflow, prompts, screenshots, test results, improvement re-test, and Responsible AI checks. |
+| [5-reflection.md](5-reflection.md) | My notes on what AI handled well, where it struggled, and what I would do differently next time. |
 
 ---
 
-## Core Skills Demonstrated
+## Mini-Project: Personal Expense Budget Advisor
 
-* **Iterative Prompt Engineering:** Transforming vague baseline prompts into structured, role- and constraint-driven prompts with measurable improvements in output quality.
-* **AI-Assisted Coding & Root-Cause Debugging:** Generating functional Python scripts with AI, diagnosing API/runtime failures (resolving a retired model `404` error), and documenting fixes.
-* **Human-in-the-Loop Productivity:** Creating summaries, business emails, and presentation outlines with explicit verification notes checking factual accuracy, tone, and numbers.
-* **Full-Stack AI Application Development:** Building and deploying a working expense analysis app powered by **Python**, **Streamlit**, **pandas**, and the **Groq API**.
-* **Empirical Testing & Responsible AI:** Multi-input testing with transparent pass/fail metrics, honest reporting of non-improvements, hallucination prevention, and data privacy checks.
+**Live App:** [https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)  
+**Project Folder:** [4-ai-mini-project](4-ai-mini-project/)
 
----
-
-## Repository Architecture
-
-```text
-my-ai-portfolio/
-├── README.md                 # Portfolio overview, links, and project summary
-├── 1-prompt-templates/       # 5 before-and-after prompt templates + measured results (prompts.md)
-├── 2-ai-coding/              # AI-written code, retired model 404 bug diagnosis & fix
-├── 3-productivity/           # Verified summary, email, and slide outline samples
-├── 4-ai-mini-project/        # Personal Expense Budget Advisor app, screenshots, tests & Responsible AI
-└── 5-reflection.md           # Full module reflection on strengths, failures & lessons
-```
-
-| Deliverable | Folder / File | Key Contents |
-| :--- | :--- | :--- |
-| **01. Prompt Templates** | [`1-prompt-templates/`](1-prompt-templates/prompts.md) | Five real-world tasks comparing the **original weak prompt**, **improved prompt**, and **measured result**. |
-| **02. AI Coding & Fix** | [`2-ai-coding/`](2-ai-coding/) | AI-generated code alongside the exact **retired model (`404`) bug**, how it was discovered, and the verified fix. |
-| **03. Productivity Samples** | [`3-productivity/`](3-productivity/) | AI-generated **summary**, **email**, and **slide outline**, each documented with what was manually verified. |
-| **04. Individual Mini-Project** | [`4-ai-mini-project/`](4-ai-mini-project/) | **Personal Expense Budget Advisor**: problem statement, workflow, prompts, screenshots, multi-input test results, failure logs, improvement re-test, and Responsible AI checks. |
-| **05. Module Reflection** | [`5-reflection.md`](5-reflection.md) | Detailed analysis of what AI did well, where it failed, key takeaways, and workflow changes going forward. |
+### What It Does
+- **Uploads Monthly Expenses:** Takes a CSV file of everyday spending transactions.
+- **Categorises with Groq API:** Labels each expense into categories like Food, Travel, Bills, Shopping, or Health.
+- **Calculates Totals with pandas:** Handles all sums, category shares, and breakdowns in `pandas` so there are no math errors.
+- **Suggests Saving Tips:** Gives practical budget tips based on the user's actual category totals.
+- **Includes Basic Guardrails:** Flags potential misclassifications and reminds users not to upload sensitive bank details.
 
 ---
 
-## Featured Mini-Project: Personal Expense Budget Advisor
+## Tools Used
 
-**Launch Live App:** (https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)  
-**Explore Code & Evidence:** [`4-ai-mini-project/`](4-ai-mini-project/)
-
-### System Pipeline
-```text
-┌─────────────────────┐     ┌────────────────────────┐     ┌─────────────────────────┐     ┌────────────────────────┐
-│  Monthly Expenses   │ ──▶ │  Groq API (LLM)        │ ──▶ │  pandas Data Engine     │ ──▶ │  Streamlit UI & Tips   │
-│  (CSV / File Input) │     │  Transaction Labelling │     │  Exact Totals & Ratios  │     │  Insights + Guardrails │
-└─────────────────────┘     └────────────────────────┘     └─────────────────────────┘     └────────────────────────┘
-```
-
-### Key Capabilities & Engineering Decisions
-* **Automated Expense Categorisation:** Uses the **Groq API** to classify raw transaction descriptions into clean spending categories.
-* **Hallucination-Free Math:** Delegates all numerical totals, percentages, and category breakdowns strictly to **pandas** rather than relying on LLM arithmetic.
-* **Actionable Budget Insights:** Generates personalised saving recommendations grounded in the user's actual computed spending ratios.
-* **Tested & Iterated:** Benchmarked across multiple test cases with documented pass/fail counts, edge-case failure explanations, and an iterative refinement verified through re-testing.
-* **Responsible AI by Design:** Enforces privacy awareness on uploaded financial records, numerical cross-checks, and clear disclaimers against misclassified transactions.
-
----
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Groq API](https://img.shields.io/badge/Groq_API-F55036?style=flat-square)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white)
+Python • Streamlit • pandas • Groq API • GitHub Pages
