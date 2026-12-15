@@ -1,60 +1,43 @@
 # My AI Portfolio
 
-**Name:** Surendhar B  
-**Course / Batch:** T.I.M.E. Generative AI Module  
-**GitHub Repository:** https://github.com/Surendhar-cr7/my-ai-portfolio  
-**Portfolio Website:** https://surendhar-cr7.github.io/my-ai-portfolio/
+[![Portfolio Website](https://img.shields.io/badge/Portfolio_Website-Live-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://surendhar-cr7.github.io/my-ai-portfolio/)
+[![Mini-Project Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-my--ai--portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Surendhar-cr7/my-ai-portfolio)
+
+> End-to-end portfolio of prompt engineering experiments, AI-assisted debugging, verified productivity outputs, and a deployed **Personal Expense Budget Advisor** web application built during the **T.I.M.E. Generative AI Module (Batch TI10)**.
 
 ---
 
-## Skills Learned
+## Student Profile & Links
 
-- Writing and improving prompts: weak prompt, improved prompt, measured result
-- Using AI to write code, then finding and fixing its mistakes
-- Using AI for a summary, an email, and a slide outline, and checking each one
-- Building a working AI-assisted app with Streamlit, the Groq API, and pandas
-- Testing with multiple inputs and reporting failures and non-improvements honestly
-- Responsible AI: hallucinations, wording errors, privacy checks, and number checks
-
----
-
-## Contents
-
-| Folder | What is inside |
-|----------|----------|
-| [1-prompt-templates](1-prompt-templates/) | Five prompts with weak and improved versions and measured results |
-| [2-ai-coding](2-ai-coding/) | AI-written code, one bug (retired model, 404 error), the fix and how I found it |
-| [3-productivity](3-productivity/) | AI-made summary, email and slide outline, with what I verified |
-| [4-ai-mini-project](4-ai-mini-project/) | Personal Expense Budget Advisor: problem, workflow, prompts, tests, improvement, responsible AI |
-| [5-reflection.md](5-reflection.md) | What AI did well, where it failed, what I learned, and what I will do differently |
+| Field | Details |
+| :--- | :--- |
+| **Student Name** | Surendhar B |
+| **Course / Batch** | T.I.M.E. Generative AI Module — **Batch TI10** |
+| **GitHub Username** | [@Surendhar-cr7](https://github.com/Surendhar-cr7) |
+| **GitHub Repository** | [https://github.com/Surendhar-cr7/my-ai-portfolio](https://github.com/Surendhar-cr7/my-ai-portfolio) |
+| **Portfolio Website** | [https://surendhar-cr7.github.io/my-ai-portfolio/](https://surendhar-cr7.github.io/my-ai-portfolio/) |
+| **Live Mini-Project** | [https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/) |
 
 ---
 
-## Mini-Project
+## Core Skills Demonstrated
 
-### Personal Expense Budget Advisor
-
-A web application that:
-
-- Uploads a month of expenses
-- Categorises transactions using AI
-- Calculates totals and insights using pandas
-- Provides personalised saving tips
-- Demonstrates responsible AI practices
-
-**Live App:**  
-https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/
+* **Iterative Prompt Engineering:** Transforming vague baseline prompts into structured, role- and constraint-driven prompts with measurable improvements in output quality.
+* **AI-Assisted Coding & Root-Cause Debugging:** Generating functional Python scripts with AI, diagnosing API/runtime failures (resolving a retired model `404` error), and documenting fixes.
+* **Human-in-the-Loop Productivity:** Creating summaries, business emails, and presentation outlines with explicit verification notes checking factual accuracy, tone, and numbers.
+* **Full-Stack AI Application Development:** Building and deploying a working expense analysis app powered by **Python**, **Streamlit**, **pandas**, and the **Groq API**.
+* **Empirical Testing & Responsible AI:** Multi-input testing with transparent pass/fail metrics, honest reporting of non-improvements, hallucination prevention, and data privacy checks.
 
 ---
 
-## Portfolio Links
+## Repository Architecture
 
-- **GitHub Repository:** https://github.com/Surendhar-cr7/my-ai-portfolio
-- **Portfolio Website:** https://surendhar-cr7.github.io/my-ai-portfolio/
-- **Mini-Project Demo:** https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/
-
----
-
-## Reflection
-
-This portfolio documents my learning journey in prompt engineering, AI-assisted coding, productivity workflows, and responsible AI development through practical exercises and a real-world mini-project.
+```text
+my-ai-portfolio/
+├── README.md                 # Portfolio overview, links, and project summary
+├── 1-prompt-templates/       # 5 before-and-after prompt templates + measured results
+├── 2-ai-coding/              # AI-written code, retired model 404 bug diagnosis & fix
+├── 3-productivity/           # Verified summary, email, and slide outline samples
+├── 4-ai-mini-project/        # Personal Expense Budget Advisor app, tests & Responsible AI
+└── 5-reflection.md           # Full module reflection on strengths, failures & lessons
