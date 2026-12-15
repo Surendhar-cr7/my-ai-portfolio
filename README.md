@@ -17,7 +17,7 @@
 | **GitHub Username** | [@Surendhar-cr7](https://github.com/Surendhar-cr7) |
 | **GitHub Repository** | [https://github.com/Surendhar-cr7/my-ai-portfolio](https://github.com/Surendhar-cr7/my-ai-portfolio) |
 | **Portfolio Website** | [https://surendhar-cr7.github.io/my-ai-portfolio/](https://surendhar-cr7.github.io/my-ai-portfolio/) |
-| **Live Mini-Project** | [https://m34cvgcrzackpoy5mhextn.streamlit.app/](https://m34cvgcrzackpoy5mhextn.streamlit.app/) |
+| **Live Mini-Project** | [https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/) |
 
 ---
 
