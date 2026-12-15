@@ -1,6 +1,6 @@
 # 3. Productivity Samples
 
-All three samples below were generated with AI using my **Personal Expense Budget Advisor** project as the source. Each section includes the checks I ran against my README and app screenshots (`[x]` = verified).
+All three samples below were generated with AI using my Personal Expense Budget Advisor project as the source. Under each sample, I listed what I manually checked against my README and app screenshots (`[x]` = verified).
 
 ---
 
@@ -9,35 +9,32 @@ All three samples below were generated with AI using my **Personal Expense Budge
 **Source:** Project README (`../4-ai-mini-project/src/expense-budget-advisor/README.md`)
 
 **Summary:**
-- The app takes a monthly expenses CSV file and breaks down where the money went.
-- An AI model (`openai/gpt-oss-120b` on Groq) fills in missing categories and writes saving tips.
-- All totals, budget gaps, and next-month estimates are calculated using `pandas`, never by the AI.
-- Rows containing UPI IDs or account numbers are blocked before any data is sent to the AI.
-- Both prompt versions scored 14/14 on the test set, so the prompt edit made no measurable difference.
+- The app takes a month of expenses as a CSV and shows where the money went.
+- An AI (`openai/gpt-oss-120b` on Groq) fills blank categories and writes saving tips.
+- All totals, the budget gap, and the next-month estimate are calculated with pandas, never by the AI.
+- Rows that look like UPI IDs or account numbers are rejected before anything is sent to the AI.
+- Both prompt versions scored 14/14 on my test set, so my one prompt change made no measurable difference.
 
-**Key takeaway:** The AI categorises transactions and gives tips, while `pandas` handles every number.
+**Key takeaway:** The AI categorises and advises, while pandas does every calculation.
 
 **What I verified:**
-- [x] Every fact matches my README (model name, 14/14 test score, and privacy check).
-- [x] No outside claims or features were added beyond what is in the README.
-- [x] Accurately states that the prompt change did not improve the score.
+- [x] Every point matches my README (model name, 14/14 score, and privacy rule).
+- [x] No outside fact was added beyond what is in the README.
+- [x] The summary accurately notes that the prompt change did not improve the score.
 
 ---
 
 ## 3.2 AI-made email
 
-**Purpose:** Submit my GitHub portfolio link to my trainer and request a demo slot.
+**Purpose:** Send my GitHub portfolio link to my trainer and ask for a demo slot.
 
-**Subject:** Submission of Generative AI Portfolio and Demo Slot Request — Surendhar B
+**Subject:** Submission of AI portfolio and request for demo slot
 
 Dear Sir/Madam,
 
-I have completed my Generative AI Module (Batch TI10) deliverables. You can review my GitHub repository and live portfolio website at the links below:
+I have completed my Generative AI individual deliverables for Batch TI10. My GitHub portfolio, including my Personal Expense Budget Advisor mini-project, is here: https://github.com/Surendhar-cr7/my-ai-portfolio
 
-- **GitHub Repository:** https://github.com/Surendhar-cr7/my-ai-portfolio
-- **Portfolio Website:** https://surendhar-cr7.github.io/my-ai-portfolio/
-
-The portfolio includes my prompt templates, AI coding fix, productivity samples, the Personal Expense Budget Advisor mini-project with test results, and my reflection.
+The portfolio contains my prompt templates, AI coding fix, productivity samples, mini-project with test results, and my reflection.
 
 Could you please let me know a convenient slot this week for my project demo?
 
@@ -47,9 +44,9 @@ Regards,
 Surendhar B
 
 **What I verified:**
-- [x] Both the GitHub repository URL and live portfolio URL work and point to my account.
-- [x] Student name, batch (TI10), and word count (under 120 words) are accurate.
-- [x] Every deliverable listed in the email exists in the repository.
+- [x] The repository link works and opens my portfolio.
+- [x] My name, batch (TI10), and word count (under 120 words) are accurate.
+- [x] The email does not claim anything that is missing from my portfolio.
 
 ---
 
@@ -58,25 +55,25 @@ Surendhar B
 **Topic:** 3-minute demo of my Personal Expense Budget Advisor
 
 1. **Problem**
-   - People struggle to see where last month's money actually went.
-   - Bank and UPI statements list merchant names rather than spending categories.
+   - People cannot say where last month's money went.
+   - Statements list merchants, not categories.
 2. **Solution**
-   - AI fills in blank categories and suggests practical saving tips.
-   - `pandas` computes every total and percentage so the AI never guesses math.
+   - AI fills blank categories and writes saving tips.
+   - pandas calculates every total, never the AI.
 3. **Demo**
-   - Sample CSV: 63 rows total, 45 with blank categories.
-   - Net spend of Rs 54,131.00 broken down by category with a pie chart.
+   - Sample CSV: 63 rows, 45 with blank categories.
+   - Net spend Rs 54,131.00, shown by category with a pie chart.
 4. **Testing**
-   - 14 live categorisation tests: 14/14 passed across both prompt versions.
-   - Offline `pytest` suite: all calculation and privacy-filter checks passed.
+   - 14 live categorisation tests: 14/14 passed for both prompt versions.
+   - Offline pytest checks: all pandas calculation and privacy-filter tests passed.
 5. **Responsible AI**
-   - UPI IDs and account numbers are filtered out before reaching the AI.
-   - Caught an AI mistake during testing where it mislabelled a monthly budget as "annual".
+   - UPI IDs and account numbers are blocked before reaching the AI.
+   - One AI mistake found: it called a monthly budget "annual".
 6. **Next steps**
-   - Add a harder edge-case test set and per-category budget limits.
-   - Support multi-month spending comparisons.
+   - Harder test set and per-category budgets.
+   - Multi-month trends.
 
 **What I verified:**
-- [x] All numbers (63 rows, 45 blank, Rs 54,131.00, 14/14) match my app screenshots and README.
-- [x] Offline test bullet reflects my actual `pytest` results instead of a placeholder.
-- [x] Slides follow the exact required sequence: Problem, Solution, Demo, Testing, Responsible AI, Next steps.
+- [x] Every number (63 rows, 45 blank, Rs 54,131.00, 14/14) matches my app screenshots and README.
+- [x] The offline testing bullet reflects my actual pytest run.
+- [x] The slide order is Problem, Solution, Demo, Testing, Responsible AI, Next steps.
