@@ -55,7 +55,7 @@ my-ai-portfolio/
 
 ## Featured Mini-Project: Personal Expense Budget Advisor
 
-**Launch Live App:** [https://m34cvgcrzackpoy5mhextn.streamlit.app/](https://m34cvgcrzackpoy5mhextn.streamlit.app/)  
+**Launch Live App:** [https://m34cvgcrzackpoy5mhextn.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)  
 **Explore Code & Evidence:** [`4-ai-mini-project/`](4-ai-mini-project/)
 
 ### System Pipeline
