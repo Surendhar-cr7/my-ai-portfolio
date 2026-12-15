@@ -7,7 +7,7 @@ Streamlit · Groq API · Pandas · Plotly
 
 | | |
 |---|---|
-| **Live app** | 👉 [https://m34cvgcrzackpoy5mhextn.streamlit.app/](https://m34cvgcrzackpoy5mhextn.streamlit.app/) |
+| **Live app** | 👉 [https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/) |
 | **Repository** | [github.com/Surendhar-cr7/github-template-kit---44130475-](https://github.com/Surendhar-cr7/github-template-kit---44130475-) |
 | **Model** | `openai/gpt-oss-120b` via the Groq API |
 | **Author** | Surendhar B |
