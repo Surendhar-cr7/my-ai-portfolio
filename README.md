@@ -24,4 +24,20 @@
 ## Core Skills Demonstrated
 
 * **Iterative Prompt Engineering:** Transforming vague baseline prompts into structured, role- and constraint-driven prompts with measurable improvements in output quality.
-* **AI-Assisted Coding & Root-Cause Debugging:** Generating functional Python scripts with AI, diagnosing API/runtime failures (resolving a retired model `404` error),
+* **AI-Assisted Coding & Root-Cause Debugging:** Generating functional Python scripts with AI, diagnosing API/runtime failures (resolving a retired model `404` error), and documenting fixes.
+* **Human-in-the-Loop Productivity:** Creating summaries, business emails, and presentation outlines with explicit verification notes checking factual accuracy, tone, and numbers.
+* **Full-Stack AI Application Development:** Building and deploying a working expense analysis app powered by **Python**, **Streamlit**, **pandas**, and the **Groq API**.
+* **Empirical Testing & Responsible AI:** Multi-input testing with transparent pass/fail metrics, honest reporting of non-improvements, hallucination prevention, and data privacy checks.
+
+---
+
+## Repository Architecture
+
+```text
+my-ai-portfolio/
+├── README.md                 # Portfolio overview, links, and project summary
+├── 1-prompt-templates/       # 5 before-and-after prompt templates + measured results (prompts.md)
+├── 2-ai-coding/              # AI-written code, retired model 404 bug diagnosis & fix
+├── 3-productivity/           # Verified summary, email, and slide outline samples
+├── 4-ai-mini-project/        # Personal Expense Budget Advisor app, screenshots, tests & Responsible AI
+└── 5-reflection.md           # Full module reflection on strengths, failures & lessons
