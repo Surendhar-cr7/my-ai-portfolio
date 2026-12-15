@@ -8,7 +8,11 @@
 ![Groq API](https://img.shields.io/badge/Groq_API-F55036)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=github&logoColor=white)
 
-**Surendhar B** · T.I.M.E. Generative AI Module, Batch TI10 · [GitHub: @Surendhar-cr7](https://github.com/Surendhar-cr7)
+**Student name:** Surendhar B  
+**Course / Batch:** T.I.M.E. Generative AI Module — Batch TI10  
+**GitHub username:** [@Surendhar-cr7](https://github.com/Surendhar-cr7)  
+**Portfolio website:** [surendhar-cr7.github.io/my-ai-portfolio](https://surendhar-cr7.github.io/my-ai-portfolio/)  
+**Live mini-project:** [Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
 
 ### 🚀 [Try the live app: Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
 
