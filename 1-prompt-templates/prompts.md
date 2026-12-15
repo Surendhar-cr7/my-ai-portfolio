@@ -139,6 +139,7 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 ---
 
 ## Summary
+
 | Prompt | Weak score | Improved score |
 | :--- | :--- | :--- |
 | 1. Summary | 2 / 5 | 5 / 5 |
