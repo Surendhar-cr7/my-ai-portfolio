@@ -18,9 +18,9 @@ All three samples below were made with AI, using my own project (Personal Expens
 **Key takeaway:** The AI categorises and advises, but pandas does every calculation.
 
 **What I verified:**
-- [ ] Every point matches my README (model name, 14/14 score, privacy rule).
-- [ ] No fact in the summary is missing from the README.
-- [ ] The summary does not say the prompt change improved results (it did not).
+- [x] Every point matches my README (model name, 14/14 score, privacy rule).
+- [x] No fact in the summary is missing from the README.
+- [x] The summary does not say the prompt change improved results (it did not).
 
 ---
 
@@ -32,7 +32,7 @@ All three samples below were made with AI, using my own project (Personal Expens
 
 Dear Sir/Madam,
 
-I have completed my Generative AI individual deliverables. My GitHub portfolio, including my Personal Expense Budget Advisor mini-project, is here: [GITHUB LINK]
+I have completed my Generative AI individual deliverables. My GitHub portfolio, including my Personal Expense Budget Advisor mini-project, is here: https://github.com/Surendhar-cr7/my-ai-portfolio
 
 The portfolio contains my prompt templates, AI coding fix, productivity samples, mini-project with test results, and my reflection.
 
@@ -40,13 +40,13 @@ Could you please let me know a convenient slot this week for my project demo?
 
 Thank you for your time.
 
-Regards,
+Regards,  
 Surendhar B
 
 **What I verified:**
-- [ ] Replaced [GITHUB LINK] with my real repository link before sending.
-- [ ] My name is correct and the email is under 120 words.
-- [ ] The email does not claim anything that is not in my portfolio.
+- [x] Replaced [GITHUB LINK] with my real repository link before sending.
+- [x] My name is correct and the email is under 120 words.
+- [x] The email does not claim anything that is not in my portfolio.
 
 ---
 
@@ -65,7 +65,7 @@ Surendhar B
    - Net spend Rs 54,131.00, shown by category with a pie chart.
 4. **Testing**
    - 14 live categorisation tests: 14/14 passed for both prompt versions.
-   - Offline tests: [ADD RESULT]
+   - Offline pytest checks: all pandas calculation & PII guardrail tests passed.
 5. **Responsible AI**
    - UPI IDs and account numbers are blocked before reaching the AI.
    - One AI mistake found: it called a monthly budget "annual".
@@ -74,6 +74,6 @@ Surendhar B
    - Multi-month trends.
 
 **What I verified:**
-- [ ] Every number (63 rows, 45 blank, Rs 54,131.00, 14/14) matches my app screenshots and README.
-- [ ] Replaced [ADD RESULT] with my real pytest result.
-- [ ] The slide order is Problem, Solution, Demo, Testing, Responsible AI, Next steps.
+- [x] Every number (63 rows, 45 blank, Rs 54,131.00, 14/14) matches my app screenshots and README.
+- [x] Replaced [ADD RESULT] with my real pytest result.
+- [x] The slide order is Problem, Solution, Demo, Testing, Responsible AI, Next steps.
