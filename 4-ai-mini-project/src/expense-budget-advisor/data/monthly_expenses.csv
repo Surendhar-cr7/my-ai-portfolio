@@ -1,0 +1,64 @@
+date,description,amount,payment_mode,category
+2026-11-01,House rent,12000,UPI,Bills
+2026-11-01,Swiggy order,342,UPI,
+2026-11-02,BigBasket groceries,1480,UPI,Food
+2026-11-02,Uber ride to office,215,UPI,
+2026-11-03,Airtel mobile recharge,399,UPI,Bills
+2026-11-03,Zomato dinner,468,Card,
+2026-11-04,Metro card top-up,500,Cash,Travel
+2026-11-04,Netflix subscription,649,Card,
+2026-11-05,Amazon order,1899,Card,
+2026-11-05,Apollo Pharmacy medicines,540,UPI,
+2026-11-06,Tea stall,40,Cash,Food
+2026-11-06,Electricity bill TNEB,1320,UPI,Bills
+2026-11-07,Myntra shirt,1299,Card,
+2026-11-07,Swiggy Instamart,760,UPI,
+2026-11-08,Ola auto,130,Cash,Travel
+2026-11-08,PVR movie tickets,700,Card,
+2026-11-09,Dominos pizza,620,Card,
+2026-11-09,Dental checkup,800,Cash,Health
+2026-11-10,Broadband bill,849,UPI,Bills
+2026-11-10,Starbucks coffee,350,Card,
+2026-11-11,Flipkart headphones,1599,Card,
+2026-11-11,Petrol,1200,UPI,Travel
+2026-11-12,Swiggy order,289,UPI,
+2026-11-12,Gym membership,1500,UPI,Health
+2026-11-13,Vegetable market,320,Cash,Food
+2026-11-13,Rapido bike taxi,85,UPI,
+2026-11-14,Zomato lunch,255,UPI,
+2026-11-14,Diwali gifts - sweets box,900,Cash,
+2026-11-15,Spotify Premium,119,Card,
+2026-11-15,Water bill,210,UPI,Bills
+2026-11-15,Monthly tiffin service,3000,UPI,
+2026-11-16,Amazon Prime renewal,1499,Card,
+2026-11-16,Swiggy order,376,UPI,
+2026-11-17,Ajio jeans,1799,Card,
+2026-11-17,Auto to station,60,Cash,
+2026-11-18,Myntra refund,-1299,Card,
+2026-11-18,Cafe Coffee Day,280,UPI,
+2026-11-19,IRCTC train ticket,745,UPI,
+2026-11-19,Eye test,300,Cash,Health
+2026-11-20,D-Mart groceries,2150,Card,Food
+2026-11-20,Zomato order,412,UPI,
+2026-11-21,Uber ride,310,UPI,
+2026-11-21,Book store - novels,650,Cash,
+2026-11-22,Biryani house,520,UPI,
+2026-11-22,Cooking gas cylinder,903,UPI,Bills
+2026-11-23,Pharmacy - vitamins,430,UPI,
+2026-11-23,Swiggy order,298,UPI,
+2026-11-24,Bus ticket,120,Cash,Travel
+2026-11-24,Amazon order,749,Card,
+2026-11-25,Hotstar subscription,299,Card,
+2026-11-25,Doctor consultation,600,Cash,
+2026-11-26,Ice cream parlour,180,Cash,
+2026-11-26,Fuel,800,UPI,
+2026-11-27,Zomato dinner,540,Card,
+2026-11-27,Haircut,250,Cash,
+2026-11-28,Reliance Trends kurta,1199,Card,
+2026-11-28,Swiggy order,334,UPI,
+2026-11-29,Weekend trip - cab,1850,UPI,
+2026-11-29,Movie snacks,320,Cash,
+2026-11-30,Insurance premium,2200,UPI,Bills
+2026-11-30,Chai and snacks,90,Cash,
+2026-11-30,Mobile cover and charger,450,Card,
+2026-11-30,Zomato refund,-120,UPI,
