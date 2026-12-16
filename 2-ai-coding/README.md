@@ -1,3 +1,4 @@
+**Live app:** https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/
 # 📄 AI Invoice Data Extraction
 
 ### AI-Assisted Python Development Project
