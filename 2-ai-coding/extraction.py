@@ -1,12 +1,10 @@
 
-"""Extract structured information from invoice text."""
-
 import re
 import pandas as pd
 
 
 def extract_invoice(text):
-    """Extract common invoice fields using regular expressions."""
+    """Extract invoice details from plain-text invoice content."""
 
     patterns = {
         "invoice_number": r"Invoice\s*(?:No|Number|#)\s*[:#]?\s*([A-Z0-9-]+)",
@@ -19,11 +17,7 @@ def extract_invoice(text):
 
     for field, pattern in patterns.items():
         match = re.search(pattern, text, re.IGNORECASE)
-
-        result[field] = (
-            match.group(1).strip()
-            if match else None
-        )
+        result[field] = match.group(1).strip() if match else None
 
     if result["total_amount"]:
         result["total_amount"] = float(
@@ -34,27 +28,11 @@ def extract_invoice(text):
 
 
 def process_invoices(invoice_texts):
-    """Process multiple invoices into a DataFrame."""
+    """Extract information from multiple invoices."""
 
-    records = [
-        extract_invoice(text)
-        for text in invoice_texts
-    ]
+    records = []
+
+    for text in invoice_texts:
+        records.append(extract_invoice(text))
 
     return pd.DataFrame(records)
-
-
-if __name__ == "__main__":
-
-    sample_invoice = """
-    Invoice No: INV-1001
-    Date: 2026-12-01
-    Customer: ABC Technologies
-    Total: INR 15000.00
-    """
-
-    result = extract_invoice(sample_invoice)
-
-    print("Extracted Invoice Details:")
-    for key, value in result.items():
-        print(f"{key}: {value}")
