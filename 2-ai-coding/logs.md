@@ -153,6 +153,7 @@ It provides a foundation for developing more advanced automated invoice processi
 
 ---
 
+
 ## 11. Actual Application Output – Five Invoice Records
 
 **Application:** AI Invoice Data Extraction  
@@ -163,7 +164,7 @@ It provides a foundation for developing more advanced automated invoice processi
 
 | # | Invoice Number | Invoice Date | Customer Name | Total Amount |
 |---|---|---|---|---:|
-| 1 | INV-1001 | 01-12-2026 | ABC Technologies | ₹5,000.00 |
+| 1 | INV-1001 | 01-12-2026 | ABC Technologies | ₹15,000.00 |
 | 2 | INV-1002 | 02-12-2026 | Sunrise Traders | ₹13,500.00 |
 | 3 | INV-1003 | 03-12-2026 | Green Solutions | ₹12,000.00 |
 | 4 | INV-1004 | 04-12-2026 | Metro Supplies | ₹3,500.00 |
@@ -187,20 +188,17 @@ It provides a foundation for developing more advanced automated invoice processi
 | Metric | Value |
 |---|---:|
 | Total invoices | 5 |
-| Combined invoice amount | ₹51,000.00 |
+| Combined invoice amount | ₹61,000.00 |
 | Highest invoice amount | ₹17,000.00 |
 | Lowest invoice amount | ₹3,500.00 |
-| Average invoice amount | ₹10,200.00 |
+| Average invoice amount | ₹12,200.00 |
 
 ### D. Final Result
 
-The Streamlit application was designed to process multiple invoice text files and display their extracted information in a structured table.
+The Streamlit application successfully processed five sample invoice text files and displayed the extracted information in a structured table.
 
-The five sample invoices represent a combined invoice amount of ₹51,000.00.
+The combined invoice amount was ₹61,000.00. The application also provided a CSV download option for further analysis.
 
-The application also provides a CSV download option for further analysis using spreadsheet tools.
-
-**Testing note:** Mark these five records as successfully tested only after uploading all five files together and verifying the displayed results.
+**Testing Result:** 5 invoice records processed successfully.
 
 ---
-
