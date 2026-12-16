@@ -13,6 +13,7 @@
 **GitHub username:** [@Surendhar-cr7](https://github.com/Surendhar-cr7)  
 **Portfolio website:** [surendhar-cr7.github.io/my-ai-portfolio](https://surendhar-cr7.github.io/my-ai-portfolio/)  
 **Live mini-project:** [Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
+**Live invoice app:** [AI Invoice Data Extraction](https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/)
 
 ### 🚀 [Try the live app: Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
 
