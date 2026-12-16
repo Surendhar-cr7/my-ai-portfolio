@@ -12,18 +12,18 @@ st.set_page_config(
 st.title("📄 AI Invoice Data Extraction")
 
 st.write(
-    "Upload TXT or PDF invoice files and extract "
+    "Upload TXT, PDF or image invoices and extract "
     "structured information automatically."
 )
 
 st.info(
-    "This application uses Python regular expressions "
-    "and PDF text extraction to process invoices."
+    "Supports regular expressions, PDF text extraction "
+    "and OCR for scanned invoices."
 )
 
 uploaded_files = st.file_uploader(
     "Upload invoice files",
-    type=["txt", "pdf"],
+    type=["txt", "pdf", "png", "jpg", "jpeg"],
     accept_multiple_files=True
 )
 
@@ -31,16 +31,18 @@ if uploaded_files:
 
     results = []
 
-    for uploaded_file in uploaded_files:
+    with st.spinner("Processing invoice files..."):
 
-        try:
-            result = process_invoice(uploaded_file)
-            results.append(result)
+        for uploaded_file in uploaded_files:
 
-        except Exception as e:
-            st.error(
-                f"Error processing {uploaded_file.name}: {e}"
-            )
+            try:
+                result = process_invoice(uploaded_file)
+                results.append(result)
+
+            except Exception as e:
+                st.error(
+                    f"Error processing {uploaded_file.name}: {e}"
+                )
 
     if results:
 
@@ -55,10 +57,7 @@ if uploaded_files:
 
         col1, col2, col3 = st.columns(3)
 
-        col1.metric(
-            "Invoices Processed",
-            len(df)
-        )
+        col1.metric("Invoices Processed", len(df))
 
         total = pd.to_numeric(
             df["total_amount"],
@@ -71,7 +70,7 @@ if uploaded_files:
         )
 
         col3.metric(
-            "Successful Extractions",
+            "Invoice Numbers Extracted",
             df["invoice_number"].notna().sum()
         )
 
@@ -82,7 +81,7 @@ if uploaded_files:
         ).encode("utf-8")
 
         st.download_button(
-            label="Download Extracted CSV",
+            "Download Extracted CSV",
             data=csv_data,
             file_name="extracted_invoices.csv",
             mime="text/csv"
@@ -90,11 +89,11 @@ if uploaded_files:
 
 else:
 
-    st.warning(
-        "Please upload TXT or PDF invoice files."
-    )
+    st.warning("Please upload invoice files.")
 
-    st.subheader("Sample Invoice Format")
+    st.subheader("Supported formats")
+
+    st.write("TXT | PDF | PNG | JPG | JPEG")
 
     st.code("""
 Invoice No: INV-1001
