@@ -12,18 +12,18 @@ st.set_page_config(
 st.title("📄 AI Invoice Data Extraction")
 
 st.write(
-    "Upload TXT, PDF or image invoices and extract "
+    "Upload TXT or PDF invoices and extract "
     "structured information automatically."
 )
 
 st.info(
-    "Supports Python regular expressions, PDF text extraction "
-    "and OCR for scanned invoices."
+    "Supports TXT and text-based PDF invoices. "
+    "Scanned images are not supported yet."
 )
 
 uploaded_files = st.file_uploader(
     "Upload invoice files",
-    type=["txt", "pdf", "png", "jpg", "jpeg"],
+    type=["txt", "pdf"],
     accept_multiple_files=True
 )
 
@@ -85,7 +85,7 @@ else:
 
     st.subheader("Supported formats")
 
-    st.write("TXT | PDF | PNG | JPG | JPEG")
+    st.write("TXT | PDF")
 
     st.code("""
 Invoice No: INV-1001
