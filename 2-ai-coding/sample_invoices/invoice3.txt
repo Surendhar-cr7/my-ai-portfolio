@@ -1,0 +1,4 @@
+Invoice No: INV-1003
+Date: 2026-12-03
+Customer: Green Solutions
+Total: INR 12000

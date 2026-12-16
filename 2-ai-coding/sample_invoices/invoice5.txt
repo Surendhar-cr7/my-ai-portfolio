@@ -1,0 +1,4 @@
+Invoice No: INV-1005
+Date: 2026-12-05
+Customer: Digital World
+Total: INR 17000
