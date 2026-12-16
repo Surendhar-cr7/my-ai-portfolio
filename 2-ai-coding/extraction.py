@@ -1,38 +1,65 @@
-
 import re
-import pandas as pd
+from pathlib import Path
+from pypdf import PdfReader
 
 
-def extract_invoice(text):
-    """Extract invoice details from plain-text invoice content."""
+def extract_text_from_file(uploaded_file):
+    """Read invoice content from TXT or PDF files."""
+
+    filename = uploaded_file.name.lower()
+
+    if filename.endswith(".txt"):
+        content = uploaded_file.read()
+        return content.decode("utf-8", errors="ignore")
+
+    elif filename.endswith(".pdf"):
+        reader = PdfReader(uploaded_file)
+        pages = []
+
+        for page in reader.pages:
+            pages.append(page.extract_text() or "")
+
+        return "\n".join(pages)
+
+    else:
+        raise ValueError("Only TXT and PDF files are supported.")
+
+
+def extract_invoice_details(text):
+    """Extract important invoice fields using regular expressions."""
 
     patterns = {
-        "invoice_number": r"Invoice\s*(?:No|Number|#)\s*[:#]?\s*([A-Z0-9-]+)",
-        "invoice_date": r"Date\s*:\s*(\d{4}-\d{2}-\d{2})",
-        "customer_name": r"Customer\s*:\s*(.+)",
-        "total_amount": r"Total\s*:\s*(?:₹|Rs\.?|INR)?\s*([\d,]+(?:\.\d{1,2})?)",
+        "invoice_number": r"Invoice\s*(?:No|Number|#)\s*[:#-]?\s*([A-Za-z0-9/-]+)",
+        "invoice_date": r"Date\s*[:#-]?\s*(\d{4}-\d{2}-\d{2}|\d{2}-\d{2}-\d{4})",
+        "customer_name": r"Customer\s*[:#-]?\s*(.+)",
+        "total_amount": r"Total\s*[:#-]?\s*(?:INR|Rs\.?|₹)?\s*([\d,]+(?:\.\d{1,2})?)",
     }
 
     result = {}
 
     for field, pattern in patterns.items():
         match = re.search(pattern, text, re.IGNORECASE)
-        result[field] = match.group(1).strip() if match else None
 
-    if result["total_amount"]:
-        result["total_amount"] = float(
-            result["total_amount"].replace(",", "")
-        )
+        if match:
+            value = match.group(1).strip()
+
+            if field == "total_amount":
+                value = float(value.replace(",", ""))
+
+            result[field] = value
+        else:
+            result[field] = None
 
     return result
 
 
-def process_invoices(invoice_texts):
-    """Extract information from multiple invoices."""
+def process_invoice(uploaded_file):
+    """Process one uploaded invoice."""
 
-    records = []
+    text = extract_text_from_file(uploaded_file)
 
-    for text in invoice_texts:
-        records.append(extract_invoice(text))
+    details = extract_invoice_details(text)
 
-    return pd.DataFrame(records)
+    details["file_name"] = uploaded_file.name
+
+    return details
