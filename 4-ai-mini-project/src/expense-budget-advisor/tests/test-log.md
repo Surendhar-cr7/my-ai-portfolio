@@ -39,6 +39,7 @@ python run_tests.py --prompt categorise_v2
 ```
 
 ### v1 (baseline prompt)
+
 | # | Description | Amount | Expected | Also OK | Got | Pass | Exact | Note |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Swiggy order | 342 | Food | - | Food | PASS | yes | clear case |
@@ -60,6 +61,7 @@ python run_tests.py --prompt categorise_v2
 **Exact match with the labelling convention: 14/14**
 
 ### v2 (after the ONE prompt change)
+
 | # | Description | Amount | Expected | Also OK | Got | Pass | Exact | Note |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Swiggy order | 342 | Food | - | Food | PASS | yes | clear case |
@@ -83,7 +85,7 @@ python run_tests.py --prompt categorise_v2
 ## C. Improvement and re-test
 - **Single change:** v2 adds tie-break rules to the categorisation prompt (nothing else changed: same model, same inputs, temperature 0).
 - **Result:** v1 14/14, v2 14/14 (pass and exact match). No rows changed, so v2 made no measurable difference on this test set.
-- **Honest note:** the "Expected" column is my own labelling convention (for example subscriptions = Bills). v2 spells that convention out, so a v2 gain shows the prompt now matches the convention, not that the model became smarter. If v2 did not help, or made a row worse, say so here.
+- **Honest note:** the "Expected" column is my own labelling convention (for example subscriptions = Bills). v2 spells that convention out, so a v2 gain shows the prompt now matches the convention, not that the model became smarter.
 
 ## D. End-to-end check on the deployed app
 - [x] Sample CSV runs end-to-end on Streamlit Community Cloud
