@@ -153,6 +153,10 @@ Tested with the five sample TXT invoices:
 
 PDF upload and missing-field handling have not been tested yet. See `logs.md`.
 
+**Result for the five sample invoices:**
+
+![Five invoices extracted, total ₹61,000.00](invoice_results.png)
+
 ## 12. Future Enhancements
 
 - OCR support for scanned invoices and images.
