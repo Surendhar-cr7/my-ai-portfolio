@@ -1,0 +1,6 @@
+invoice_number,invoice_date,customer_name,description,quantity,unit_price,total_amount
+INV-1001,2026-12-01,ABC Technologies,Laptop accessories,2,2500,5000
+INV-1002,2026-12-02,Sunrise Traders,Office furniture,3,4500,13500
+INV-1003,2026-12-03,Green Solutions,Software services,1,12000,12000
+INV-1004,2026-12-04,Metro Supplies,Printer paper,10,350,3500
+INV-1005,2026-12-05,Digital World,Computer monitor,2,8500,17000
