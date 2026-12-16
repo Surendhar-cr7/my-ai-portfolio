@@ -1,0 +1,4 @@
+Invoice No: INV-1004
+Date: 2026-12-04
+Customer: Metro Supplies
+Total: INR 3500
