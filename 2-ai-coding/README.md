@@ -1,4 +1,3 @@
-
 # 📄 AI Invoice Data Extraction
 
 ### AI-Assisted Python Development Project
@@ -16,9 +15,9 @@
 
 AI Invoice Data Extraction is a Python-based application developed using AI-assisted coding.
 
-The application automates invoice data extraction by processing text files, PDF documents and scanned invoice images.
+The application automates invoice data extraction by processing text files and text-based PDF documents.
 
-It uses Python Regular Expressions, PDF processing and Optical Character Recognition (OCR) to identify important invoice information and convert unstructured documents into structured records.
+It uses Python Regular Expressions and PDF text extraction to identify important invoice information and convert unstructured documents into structured records.
 
 The extracted information is displayed through an interactive Streamlit interface and can be downloaded as a CSV file.
 
@@ -40,9 +39,6 @@ The extracted information is displayed through an interactive Streamlit interfac
 | Pandas | Data processing |
 | Regular Expressions | Invoice field extraction |
 | PyPDF | PDF text extraction |
-| Tesseract OCR | Scanned invoice recognition |
-| pdf2image | PDF page conversion |
-| Pillow | Image processing |
 | Generative AI | Coding assistance and debugging |
 
 ## 4. Key Features
@@ -50,10 +46,8 @@ The extracted information is displayed through an interactive Streamlit interfac
 - Upload multiple invoice files.
 - Extract invoice numbers and dates.
 - Identify customer names.
-- Extract descriptions and quantities.
-- Extract unit prices and total amounts.
+- Extract total amounts.
 - Process PDF documents.
-- Support scanned invoices using OCR.
 - Display extracted records in a table.
 - Calculate total invoice amounts.
 - Download extracted information as CSV.
@@ -67,9 +61,6 @@ The application extracts the following fields:
 | Invoice Number | Unique invoice identifier |
 | Invoice Date | Date of invoice |
 | Customer Name | Customer or business name |
-| Description | Product or service details |
-| Quantity | Number of items |
-| Unit Price | Price per item |
 | Total Amount | Total invoice value |
 | File Name | Original uploaded filename |
 
@@ -77,26 +68,18 @@ The application extracts the following fields:
 
 ```text
 2-ai-coding/
-│
 ├── README.md
 ├── app.py
 ├── extraction.py
-├── advisor.py
 ├── logs.md
 ├── requirements.txt
 ├── sample_data.csv
-│
-├── sample_invoices/
-│   ├── invoice1.txt
-│   ├── invoice2.txt
-│   ├── invoice3.txt
-│   ├── invoice4.txt
-│   └── invoice5.txt
-│
-└── screenshots/
-    ├── app_home.png
-    ├── invoice_results.png
-    └── csv_output.png
+└── sample_invoices/
+    ├── invoice1.txt
+    ├── invoice2.txt
+    ├── invoice3.txt
+    ├── invoice4.txt
+    └── invoice5.txt
 ```
 
 ## 7. Sample Invoice Dataset
@@ -126,8 +109,8 @@ Five synthetic invoice records are used for application testing.
 3. Reviewed and modified the generated implementation.
 4. Developed the Streamlit user interface.
 5. Integrated PDF text extraction.
-6. Configured Tesseract OCR and Poppler.
-7. Explored scanned invoice processing.
+6. Explored OCR with Tesseract and Poppler (not included in the current code).
+7. Tested the five sample invoices.
 8. Tested the application using synthetic invoice data.
 9. Improved error handling and validation.
 10. Documented the development and testing process.
@@ -146,7 +129,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-**Note:** OCR functionality requires Tesseract OCR and Poppler to be installed and configured separately.
+**Note:** Scanned invoices and images are not supported yet.
 
 ## 10. Application Output
 
@@ -160,22 +143,18 @@ It also provides:
 
 ## 11. Testing and Validation
 
-The application is designed to test:
+Tested with the five sample TXT invoices:
 
-- Invoice number extraction.
-- Date recognition.
-- Customer name extraction.
-- Numeric amount conversion.
-- Multiple invoice processing.
-- PDF text extraction.
-- OCR-based extraction.
-- Missing-field handling.
-- CSV generation.
+- All 5 invoices processed and all 5 invoice numbers extracted.
+- Total amount shown: ₹61,000.00.
+- Downloaded CSV contained 5 correct rows.
 
-Actual testing results are documented in `logs.md`.
+PDF upload and missing-field handling have not been tested yet. See `logs.md`.
 
 ## 12. Future Enhancements
 
+- OCR support for scanned invoices and images.
+- Extraction of description, quantity and unit price.
 - Groq AI integration for intelligent invoice extraction.
 - Improved recognition of different invoice layouts.
 - Invoice duplicate detection.
@@ -193,7 +172,6 @@ Through this project, I developed practical knowledge of:
 - Regular Expressions.
 - Pandas DataFrames.
 - PDF document processing.
-- Optical Character Recognition.
 - Data validation and error handling.
 - GitHub version control.
 
@@ -201,7 +179,7 @@ Through this project, I developed practical knowledge of:
 
 This project demonstrates how AI-assisted coding can support the development of practical Python applications.
 
-By combining Streamlit, Pandas, Regular Expressions, PDF processing and OCR, the application provides a foundation for automating invoice data extraction and document processing.
+By combining Streamlit, Pandas, Regular Expressions and PDF processing, the application provides a foundation for automating invoice data extraction and document processing.
 
 ---
 
