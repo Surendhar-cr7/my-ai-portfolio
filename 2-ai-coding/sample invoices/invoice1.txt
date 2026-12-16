@@ -1,4 +1,0 @@
-Invoice No: INV-1001
-Date: 2026-12-01
-Customer: ABC Technologies
-Total: INR 15000.00
