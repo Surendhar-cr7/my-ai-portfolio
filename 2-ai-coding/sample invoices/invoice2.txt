@@ -1,0 +1,4 @@
+Invoice No: INV-1002
+Date: 2026-12-02
+Customer: Sunrise Traders
+Total: INR 13500
