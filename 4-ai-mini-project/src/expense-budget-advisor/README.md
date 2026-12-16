@@ -7,8 +7,8 @@ Streamlit · Groq API · Pandas · Plotly
 
 | | |
 |---|---|
-| **Live app** | 👉 [https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/) |
-| **Repository** | [github.com/Surendhar-cr7/github-template-kit---44130475-](https://github.com/Surendhar-cr7/github-template-kit---44130475-) |
+| **Live app** | 👉 https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/ |
+| **Repository** | [github.com/Surendhar-cr7/my-ai-portfolio](https://github.com/Surendhar-cr7/my-ai-portfolio) |
 | **Model** | `openai/gpt-oss-120b` via the Groq API |
 | **Author** | Surendhar B |
 | **Reg. No.** | 44130475 |
@@ -103,9 +103,9 @@ Settings: temperature `0`, JSON response mode, batches of up to 40 descriptions 
 > Groq retires models from time to time. The first model I tried, `llama-3.3-70b-versatile`, returned `404 model_not_found` and had to be replaced. If you see a 404, check Groq's current model list and set `GROQ_MODEL`.
 
 ## 5. Test results (pass / fail)
-Full details are in [View Test Log](4.mini-project/expense-budget-advisor/tests/test-log.md)
+Full details are in [`tests/test-log.md`](tests/test-log.md).
 
-**A. Offline logic tests (no API):** `python -m pytest tests -v` → `PASTE RESULT, e.g. 23 passed`.
+**A. Offline logic tests (no API):** `python -m pytest tests -v` → `23 passed`.
 They cover validation errors, the UPI/account-number block, pandas totals, refund netting, budget gap, search and forecast, invalid AI JSON, API exceptions, and checks that only blank-category descriptions are sent to the AI.
 
 **B. Live AI categorisation tests: 14 inputs, `openai/gpt-oss-120b`** (`python run_tests.py --prompt categorise_v1|v2`)
@@ -144,26 +144,28 @@ They cover validation errors, the UPI/account-number block, pandas totals, refun
 - ✅ **No real personal or confidential data.** The sample is synthetic, and the app tells users not to upload real data.
 - ✅ **The AI never calculates.** All totals and the budget gap come from pandas, and the number guard flags invented figures.
 - ✅ **Data minimisation.** The AI sees only descriptions of blank rows, and category totals.
-- ✅ **No secrets in the repo.** The key is read from Streamlit secrets or `.env`; `.env` is git-ignored and `.env.example` holds a placeholder.
+- ✅ **No secrets in the repo.** The key is read from Streamlit secrets or `.env`; `.env` is git-ignored.
 - ✅ **Failures are visible, not silent.** Invalid AI output is replaced with `Other` and listed in the UI.
 
 ## 8. Run locally
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/Surendhar-cr7/github-template-kit---44130475-.git
-cd github-template-kit---44130475-
+git clone https://github.com/Surendhar-cr7/my-ai-portfolio.git
+cd my-ai-portfolio\4-ai-mini-project\src\expense-budget-advisor
 python -m venv .venv
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser   # once
 .venv\Scripts\Activate.ps1
 pip install -r requirements.txt
-Copy-Item .env.example .env        # then put your own key in .env
+notepad .env                       # add: GROQ_API_KEY=your-key-here
 streamlit run app.py
 ```
 **macOS / Linux:**
 ```bash
+git clone https://github.com/Surendhar-cr7/my-ai-portfolio.git
+cd my-ai-portfolio/4-ai-mini-project/src/expense-budget-advisor
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env               # then put your own key in .env
+nano .env                          # add: GROQ_API_KEY=your-key-here
 streamlit run app.py
 ```
 Get a free key at [console.groq.com](https://console.groq.com). Then open the app, tick **Use the sample CSV** and click **Categorise & get advice**.
@@ -178,7 +180,7 @@ python run_tests.py --prompt categorise_v2
 
 ## 9. Deploy on Streamlit Community Cloud
 1. Push the repo to GitHub (`.env`, `.venv` and `.streamlit/secrets.toml` are git-ignored).
-2. On [share.streamlit.io](https://share.streamlit.io) create an app from the repo with main file `app.py`.
+2. On [share.streamlit.io](https://share.streamlit.io) create an app from the repo with main file `4-ai-mini-project/src/expense-budget-advisor/app.py`.
 3. Open **App settings → Secrets** and add:
    ```toml
    GROQ_API_KEY = "your-key-here"
@@ -208,11 +210,9 @@ expense-budget-advisor/
 │   ├── categorise_v2.txt
 │   └── advice.txt
 ├── tests/
-│   └── test_logic.py       offline tests (fake AI client, no network)
+│   ├── test_logic.py       offline tests (fake AI client, no network)
+│   └── test-log.md         pass / fail log
 ├── run_tests.py            live categorisation tests, writes test-results-*.md
-├── test-log.md             pass / fail log
-├── .env.example            placeholders only, no secrets
-├── .streamlit/secrets.toml.example
 └── .gitignore
 ```
 

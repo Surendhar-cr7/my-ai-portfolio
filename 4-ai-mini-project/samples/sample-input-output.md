@@ -1,7 +1,7 @@
 # Sample input and output (live demo run)
 
 Run date: 15 Dec 2026
-App: https://m34cvgcrzackpoy5mhextn.streamlit.app/
+App: https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/
 Model: `openai/gpt-oss-120b` via Groq | Categorisation prompt: `categorise_v2`
 
 Screenshots of this run are in this folder.

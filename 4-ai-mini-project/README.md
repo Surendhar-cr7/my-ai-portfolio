@@ -2,7 +2,7 @@
 
 **Author:** Surendhar B | **Reg. No.:** 44130475
 **Course:** T.I.M.E. Generative AI Placement Training (Mini-Project AI-07)
-**Live app:** https://m34cvgcrzackpoy5mhextn.streamlit.app/
+**Live app:** https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/
 **Code:** [`src/expense-budget-advisor/`](src/expense-budget-advisor/) (full project README: [`src/expense-budget-advisor/README.md`](src/expense-budget-advisor/README.md))
 **Stack:** Python, Streamlit, Groq API (`openai/gpt-oss-120b`), pandas, Plotly
 
@@ -42,7 +42,7 @@ Full write-up: [`samples/sample-input-output.md`](samples/sample-input-output.md
 
 Inputs covered normal merchants, two refunds (negative amounts), three descriptions that fit two categories, and one meaningless input (`xyzzy 123 misc`).
 
-**Offline logic tests (no API):** `python -m pytest tests -v` -> <PASTE RESULT, e.g. 23 passed>
+**Offline logic tests (no API):** `python -m pytest tests -v` -> 23 passed
 
 Details: `src/expense-budget-advisor/tests/` and `run_tests.py`.
 
