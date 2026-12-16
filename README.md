@@ -90,7 +90,7 @@ This repository holds my individual coursework and mini-project for the T.I.M.E.
 | Section | What is inside |
 | :--- | :--- |
 | 📝 [1-prompt-templates](1-prompt-templates/prompts.md) | Five tasks comparing my original weak prompt, improved prompt, and checklist scores. |
-| 🐛 [2-ai-coding](2-ai-coding/) | AI-generated code, the retired model (`404`) bug I ran into, how I traced it, and the fix. |
+| 🐛 [2-ai-coding](2-ai-coding/) | AI-assisted invoice data extraction app (Python, Streamlit), with development logs and test results. |
 | 📋 [3-productivity](3-productivity/) | One AI-drafted summary, email and slide outline, with notes on what I checked in each. |
 | 💰 [4-ai-mini-project](4-ai-mini-project/) | Problem statement, workflow, prompts, screenshots, test results, improvement re-test, and Responsible AI checks. |
 | 🪞 [5-reflection](5-reflection.md) | What AI handled well, where it struggled, and what I would do differently next time. |
