@@ -1,31 +1,42 @@
-# 2. AI Coding
+AI Coding – Invoice Data Extraction
+Project Overview
 
-## Task given to the AI
-I asked an AI to help write the Python code for my Personal Expense Budget Advisor (`advisor.py`), which calls the Groq API to categorise expenses and write budget advice.
+This project demonstrates AI-assisted Python development through an invoice data extraction application.
 
-## Code written by AI
-File: `advisor.py` (a copy is in this folder; the project is in `../4-ai-mini-project/src/expense-budget-advisor/`).
-The AI chose the model `llama-3.3-70b-versatile` as the default model in the code.
+The application reads invoice data, extracts important fields, validates the information and converts the results into structured CSV data.
 
-## The bug I found
-- **What went wrong:** when I ran the app, the AI call failed with `404 model_not_found`. Nothing was categorised.
-- **Cause:** the model name written by the AI was no longer available on Groq. Groq retires models from time to time, and the AI's code used a model name that had been retired.
-- **How I found it:** When I clicked Categorise, the app showed a 404 model_not_found error. I read the error message, saw that the model name was not available, and changed it to a model that works on Groq.
+Objective
 
-## The fix
-```python
-# before (model name hard-coded and no longer available)
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
+To simplify invoice processing by extracting:
 
-# after (working model, and it can be changed without editing the code)
-DEFAULT_MODEL = "openai/gpt-oss-120b"   # read from the GROQ_MODEL environment variable if it is set
-```
+Invoice number
+Invoice date
+Customer name
+Description
+Quantity
+Unit price
+Total amount
+Technologies Used
+Python
+Pandas
+Regular Expressions
+CSV processing
+Generative AI assistance
+Project Files
+File	Description
+extraction.py	Invoice extraction and validation code
+logs.md	AI coding prompts, debugging and improvements
+sample_data.csv	Five sample invoice records
+AI Coding Workflow
+Used AI to explore the Python implementation.
+Generated an initial extraction script.
+Reviewed and corrected the generated code.
+Tested invoice data using sample records.
+Improved validation and error handling.
+Expected Outcome
 
-## Explanation
-AI tools do not always know which model names are currently available, because model lists change after the AI was trained. The code was correct in structure, but the default model name was out of date. I fixed it by choosing a model that is currently available on Groq, and by making the model name a setting (`GROQ_MODEL`), so a future 404 can be fixed without changing the code.
+Convert unstructured invoice text into structured records that can be analysed using Python and Pandas.
 
-## Re-test
-After the change, I ran the app again with the sample CSV. Categorisation worked and the app showed totals, charts and advice (screenshots in `../4-ai-mini-project/samples/`).
+Learning Outcome
 
-## What I would do differently
-Check the current model list before trusting a model name written by AI.
+Learned how AI-assisted coding can accelerate Python development while maintaining human review, data validation and testing.
