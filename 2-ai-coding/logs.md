@@ -1,26 +1,34 @@
 
-# AI Coding Logs – Invoice Data Extraction
+# AI Coding Logs – AI Invoice Data Extraction
 
 **Project:** AI-Assisted Invoice Data Extraction  
 **Author:** Surendhar B  
-**Register Number:** 44130475
+**Register Number:** 44130475  
+**Framework:** Streamlit  
+**Language:** Python
 
 ---
 
 ## 1. Project Initialization
 
-**Objective:** Build a Python-based invoice data extraction application with a Streamlit interface.
+**Objective:** Develop an invoice data extraction application using Python and AI-assisted coding.
 
 **AI Assistance:**
-- Explored the project architecture.
-- Generated initial Python code suggestions.
-- Identified suitable libraries for invoice processing.
+- Explored project architecture.
+- Generated initial Python code.
+- Identified libraries for invoice processing.
+- Planned a Streamlit web interface.
 
-**Technologies:** Python, Streamlit, Pandas.
+**Technologies:**
+- Python
+- Streamlit
+- Pandas
+- Regular Expressions
+- Generative AI assistance
 
 ---
 
-## 2. Invoice Data Extraction
+## 2. Initial Invoice Extraction
 
 **Objective:** Extract important information from invoice text.
 
@@ -28,96 +36,217 @@
 - Invoice number
 - Invoice date
 - Customer name
+- Description
+- Quantity
+- Unit price
 - Total amount
 
 **AI Assistance:**
 - Suggested regular expression patterns.
-- Helped structure the extraction functions.
-- Suggested handling missing invoice fields.
+- Generated extraction functions.
+- Suggested missing-field handling.
 
-**Improvement:** Implemented extraction and validation functions in `extraction.py`.
+**Implementation:** Created `extraction.py`.
 
 ---
 
-## 3. Streamlit Interface Development
+## 3. Streamlit Application Development
 
-**Objective:** Create a simple web interface for invoice processing.
+**Objective:** Create a user-friendly interface.
 
 **AI Assistance:**
 - Suggested Streamlit components.
-- Helped organise the upload and results sections.
-- Suggested displaying extracted information in a table.
+- Generated file upload functionality.
+- Suggested displaying results using Pandas.
+- Added invoice processing summaries.
 
-**Implementation:**
-- File uploader.
-- Invoice extraction.
-- Results table.
-- Extraction summary.
-- CSV download option.
+**Features Implemented:**
+- Multiple invoice uploads.
+- Extracted invoice details.
+- Total invoice amount.
+- CSV download.
+- Error messages.
 
 **File:** `app.py`
 
 ---
 
-## 4. Data Processing
+## 4. PDF Processing Integration
 
-**Objective:** Organise extracted invoice information.
+**Objective:** Support PDF invoice documents.
+
+**Libraries Used:**
+- PyPDF
+- pdf2image
+- Pillow
 
 **AI Assistance:**
-Suggested using Pandas DataFrames for structured data processing.
+- Explored PDF text extraction.
+- Suggested processing multiple PDF files.
+- Identified the need for OCR for scanned documents.
 
 **Improvement:**
-- Organised invoice records into tabular data.
-- Converted extracted totals into numeric values.
-- Prepared CSV output for download.
+Added PDF processing support to the application.
 
 ---
 
-## 5. Testing and Verification
+## 5. OCR Integration
 
-**Test Dataset:** Five synthetic invoice examples.
+**Objective:** Extract invoice information from scanned documents and images.
 
-**Test Cases:**
+**Tools Used:**
+- Tesseract OCR
+- Poppler
+- pytesseract
+- pdf2image
+- Pillow
 
-| Test Case | Expected Result |
+**AI Assistance:**
+- Explored OCR integration with Python.
+- Identified Tesseract as an OCR engine.
+- Configured Poppler for PDF-to-image conversion.
+- Explored image preprocessing.
+
+**Improvement:**
+Prepared the application for scanned PDF and image invoice extraction.
+
+**Supported formats planned:**
+- TXT
+- PDF
+- PNG
+- JPG
+- JPEG
+
+---
+
+## 6. Data Processing and Validation
+
+**Objective:** Organise extracted invoice information into structured records.
+
+**Improvements:**
+- Converted invoice amounts into numeric values.
+- Handled missing invoice fields.
+- Organised records using Pandas DataFrames.
+- Included original filenames.
+- Prepared structured CSV output.
+
+**Expected Output Fields:**
+
+| Field | Description |
 |---|---|
-| Invoice number extraction | Correct number |
-| Invoice date extraction | Correct date |
-| Customer name extraction | Correct name |
-| Total amount extraction | Correct numeric value |
-| Missing field | Returns None |
-| Multiple invoice uploads | Multiple records displayed |
-| CSV download | Structured CSV generated |
-
-**Testing Status:** Update after executing each test.
+| invoice_number | Unique invoice identifier |
+| invoice_date | Invoice date |
+| customer_name | Customer name |
+| description | Purchased item or service |
+| quantity | Item quantity |
+| unit_price | Price per unit |
+| total_amount | Invoice total |
+| file_name | Original uploaded filename |
 
 ---
 
-## 6. Challenges and Improvements
+## 7. Sample Invoice Dataset
 
-| Challenge | Improvement |
+**Objective:** Test invoice extraction using five synthetic invoice records.
+
+| Invoice Number | Customer | Date | Total Amount |
+|---|---|---|---:|
+| INV-1001 | ABC Technologies | 2026-12-01 | ₹15,000 |
+| INV-1002 | Sunrise Traders | 2026-12-02 | ₹13,500 |
+| INV-1003 | Green Solutions | 2026-12-03 | ₹12,000 |
+| INV-1004 | Metro Supplies | 2026-12-04 | ₹3,500 |
+| INV-1005 | Digital World | 2026-12-05 | ₹17,000 |
+
+**Dataset Summary:**
+
+| Metric | Value |
+|---|---:|
+| Total invoices | 5 |
+| Combined invoice amount | ₹61,000 |
+| Highest invoice | ₹17,000 |
+| Lowest invoice | ₹3,500 |
+| Average invoice amount | ₹12,200 |
+
+**Note:** These are synthetic sample records. Verify the actual application output before marking the dataset test as passed.
+
+---
+
+## 8. Application Testing
+
+**Objective:** Verify the application's extraction and processing functionality.
+
+| Test Case | Expected Result | Status |
+|---|---|---|
+| TXT invoice upload | Extract invoice details | Pending verification |
+| Multiple TXT uploads | Process multiple records | Pending verification |
+| Normal PDF upload | Extract PDF text | Pending verification |
+| Scanned PDF upload | Extract using OCR | Pending verification |
+| JPG invoice upload | Extract using OCR | Pending verification |
+| PNG invoice upload | Extract using OCR | Pending verification |
+| Missing invoice fields | Handle missing values | Pending verification |
+| CSV download | Generate structured CSV | Pending verification |
+
+---
+
+## 9. Debugging and Improvements
+
+| Issue | Improvement |
 |---|---|
-| Different invoice text formats | Regular expressions |
-| Missing invoice fields | Missing-value handling |
-| Numeric amount conversion | Python numeric conversion |
-| Multiple invoice processing | Pandas DataFrame |
-| User interaction | Streamlit interface |
-| Downloading results | CSV download functionality |
+| Python could not locate app.py | Opened the correct project directory |
+| Tesseract command not recognised | Configured Tesseract executable |
+| pdfinfo command not recognised | Added Poppler to user PATH |
+| Old Streamlit interface displayed | Updated and saved app.py |
+| Different invoice formats | Added PDF and OCR processing support |
+| Multiple invoice records | Used Pandas DataFrames |
 
 ---
 
-## 7. AI Coding Workflow
+## 10. Python Dependencies
 
-1. Used Generative AI to explore implementation approaches.
-2. Generated initial Python code suggestions.
-3. Reviewed and modified the code.
+**Libraries and Tools:**
+
+| Library / Tool | Purpose |
+|---|---|
+| Streamlit | Web application |
+| Pandas | Data processing |
+| PyPDF | PDF text extraction |
+| pytesseract | OCR integration |
+| pdf2image | PDF page conversion |
+| Pillow | Image processing |
+| Tesseract | OCR engine |
+| Poppler | PDF utilities |
+
+---
+
+## 11. AI Coding Workflow
+
+1. Used Generative AI to explore the project requirements.
+2. Generated the initial Python extraction code.
+3. Reviewed and modified the generated code.
 4. Developed the Streamlit interface.
-5. Tested extraction using sample invoice data.
-6. Reviewed errors and improved validation.
+5. Integrated PDF processing.
+6. Configured Tesseract and Poppler.
+7. Explored scanned invoice extraction using OCR.
+8. Tested the application using synthetic invoice data.
+9. Identified errors and improved the implementation.
+10. Documented development activities and testing results.
 
 ---
 
-## 8. Learning Reflection
+## 12. Future Improvements
+
+- Groq AI integration for intelligent invoice extraction.
+- Support for different invoice layouts.
+- Improved OCR accuracy.
+- Invoice duplicate detection.
+- Customer-wise invoice analytics.
+- Monthly invoice reports.
+- PDF and Excel export.
+- Advanced validation and error handling.
+
+---
+
+## 13. Learning Reflection
 
 Through this project, I improved my understanding of:
 
@@ -125,80 +254,23 @@ Through this project, I improved my understanding of:
 - Streamlit application development.
 - Regular expressions.
 - Pandas DataFrames.
+- PDF text extraction.
+- Optical Character Recognition (OCR).
 - File upload and processing.
+- Python debugging.
 - Input validation and error handling.
-- CSV generation and downloading.
+- GitHub project management.
 
 **Key Learning:**
 
-Generative AI can accelerate software development, but developers must review generated code, understand its functionality and verify results through testing.
+Generative AI can accelerate software development by helping with code generation, debugging and implementation ideas. However, generated code must be reviewed, modified and tested by the developer.
 
 ---
 
-## 9. Future Improvements
+## 14. Conclusion
 
-- PDF invoice extraction.
-- Image-based invoice processing using OCR.
-- LLM-powered intelligent invoice extraction.
-- Support for different invoice layouts.
-- Improved validation and error reporting.
+This project demonstrates AI-assisted software development through an invoice data extraction application built using Python and Streamlit.
 
----
+The application aims to convert invoice documents into structured information that can be downloaded and analysed.
 
-## 10. Conclusion
-
-This project demonstrates practical AI-assisted coding by combining Python, Pandas and Streamlit to build an invoice data extraction application.
-
-It provides a foundation for developing more advanced automated invoice processing systems.
-
----
-
-
-## 11. Actual Application Output – Five Invoice Records
-
-**Application:** AI Invoice Data Extraction  
-**Framework:** Streamlit  
-**Dataset:** 5 Synthetic Invoice Records
-
-### A. Input and Extracted Output
-
-| # | Invoice Number | Invoice Date | Customer Name | Total Amount |
-|---|---|---|---|---:|
-| 1 | INV-1001 | 01-12-2026 | ABC Technologies | ₹15,000.00 |
-| 2 | INV-1002 | 02-12-2026 | Sunrise Traders | ₹13,500.00 |
-| 3 | INV-1003 | 03-12-2026 | Green Solutions | ₹12,000.00 |
-| 4 | INV-1004 | 04-12-2026 | Metro Supplies | ₹3,500.00 |
-| 5 | INV-1005 | 05-12-2026 | Digital World | ₹17,000.00 |
-
-### B. Application Execution Summary
-
-| Description | Result |
-|---|---|
-| Invoice files uploaded | 5 |
-| Invoice records processed | 5 |
-| Invoice numbers extracted | 5 |
-| Invoice dates extracted | 5 |
-| Customer names extracted | 5 |
-| Total amounts extracted | 5 |
-| Structured table generated | Yes |
-| CSV download available | Yes |
-
-### C. Financial Summary
-
-| Metric | Value |
-|---|---:|
-| Total invoices | 5 |
-| Combined invoice amount | ₹61,000.00 |
-| Highest invoice amount | ₹17,000.00 |
-| Lowest invoice amount | ₹3,500.00 |
-| Average invoice amount | ₹12,200.00 |
-
-### D. Final Result
-
-The Streamlit application successfully processed five sample invoice text files and displayed the extracted information in a structured table.
-
-The combined invoice amount was ₹61,000.00. The application also provided a CSV download option for further analysis.
-
-**Testing Result:** 5 invoice records processed successfully.
-
----
+The project provides practical experience in Python programming, document processing, OCR integration, data validation and AI-assisted coding.
