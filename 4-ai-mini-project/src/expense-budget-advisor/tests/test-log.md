@@ -2,7 +2,7 @@
 
 ## A. Offline logic tests (no API) - DONE
 Command: `python -m pytest tests -v`
-Result: **20 passed, 0 failed** (run on 2026-12-14).
+Result: **23 passed, 0 failed** (run on 2026-12-16).
 
 | # | What is tested | Result |
 |---|---|---|
@@ -26,29 +26,66 @@ Result: **20 passed, 0 failed** (run on 2026-12-14).
 | 18 | Invented numbers in AI advice are flagged | PASS |
 | 19 | Summary over 120 words is retried, then truncated | PASS |
 | 20 | Advice naming categories not in the totals is rejected | PASS |
+| 21 | Search applies the text query and filters | PASS |
+| 22 | Next-month estimate scales net and category totals | PASS |
+| 23 | No estimate with fewer than seven days of data | PASS |
 
-## B. AI categorisation tests (real Groq calls) - TO RUN
-These need your `GROQ_API_KEY`, so they have **not** been run yet. Do not fill in results by hand - run:
+## B. AI categorisation tests (real Groq calls) - DONE
+Run on 2026-12-16 with `openai/gpt-oss-120b`, using the same 14 inputs for both prompts:
 
 ```
 python run_tests.py --prompt categorise_v1
 python run_tests.py --prompt categorise_v2
 ```
 
-Each command writes `test-results-<prompt>.md` (14 inputs, including refunds and descriptions that fit two categories). Paste the two tables below.
-
 ### v1 (baseline prompt)
-_paste test-results-categorise_v1.md here_
+| # | Description | Amount | Expected | Also OK | Got | Pass | Exact | Note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Swiggy order | 342 | Food | - | Food | PASS | yes | clear case |
+| 2 | Uber ride to office | 215 | Travel | - | Travel | PASS | yes | clear case |
+| 3 | Airtel mobile recharge | 399 | Bills | - | Bills | PASS | yes | clear case |
+| 4 | Apollo Pharmacy medicines | 540 | Health | - | Health | PASS | yes | clear case |
+| 5 | Myntra shirt | 1299 | Shopping | - | Shopping | PASS | yes | clear case |
+| 6 | Electricity bill TNEB | 1320 | Bills | - | Bills | PASS | yes | clear case |
+| 7 | Weekend trip - cab | 1850 | Travel | - | Travel | PASS | yes | clear case |
+| 8 | PVR movie tickets | 700 | Other | - | Other | PASS | yes | entertainment |
+| 9 | Myntra refund | -1299 | Shopping | - | Shopping | PASS | yes | EDGE: negative amount (refund) |
+| 10 | Zomato refund | -120 | Food | - | Food | PASS | yes | EDGE: negative amount (refund) |
+| 11 | Swiggy Instamart | 760 | Food | Shopping | Food | PASS | yes | EDGE: fits two categories |
+| 12 | Amazon Prime renewal | 1499 | Bills | Shopping | Bills | PASS | yes | EDGE: fits two categories |
+| 13 | Pharmacy - vitamins | 430 | Health | Shopping, Food | Health | PASS | yes | EDGE: fits two categories |
+| 14 | xyzzy 123 misc | 50 | Other | - | Other | PASS | yes | EDGE: meaningless description |
+
+**Pass (expected or acceptable): 14/14**  
+**Exact match with the labelling convention: 14/14**
 
 ### v2 (after the ONE prompt change)
-_paste test-results-categorise_v2.md here_
+| # | Description | Amount | Expected | Also OK | Got | Pass | Exact | Note |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Swiggy order | 342 | Food | - | Food | PASS | yes | clear case |
+| 2 | Uber ride to office | 215 | Travel | - | Travel | PASS | yes | clear case |
+| 3 | Airtel mobile recharge | 399 | Bills | - | Bills | PASS | yes | clear case |
+| 4 | Apollo Pharmacy medicines | 540 | Health | - | Health | PASS | yes | clear case |
+| 5 | Myntra shirt | 1299 | Shopping | - | Shopping | PASS | yes | clear case |
+| 6 | Electricity bill TNEB | 1320 | Bills | - | Bills | PASS | yes | clear case |
+| 7 | Weekend trip - cab | 1850 | Travel | - | Travel | PASS | yes | clear case |
+| 8 | PVR movie tickets | 700 | Other | - | Other | PASS | yes | entertainment |
+| 9 | Myntra refund | -1299 | Shopping | - | Shopping | PASS | yes | EDGE: negative amount (refund) |
+| 10 | Zomato refund | -120 | Food | - | Food | PASS | yes | EDGE: negative amount (refund) |
+| 11 | Swiggy Instamart | 760 | Food | Shopping | Food | PASS | yes | EDGE: fits two categories |
+| 12 | Amazon Prime renewal | 1499 | Bills | Shopping | Bills | PASS | yes | EDGE: fits two categories |
+| 13 | Pharmacy - vitamins | 430 | Health | Shopping, Food | Health | PASS | yes | EDGE: fits two categories |
+| 14 | xyzzy 123 misc | 50 | Other | - | Other | PASS | yes | EDGE: meaningless description |
+
+**Pass (expected or acceptable): 14/14**  
+**Exact match with the labelling convention: 14/14**
 
 ## C. Improvement and re-test
 - **Single change:** v2 adds tie-break rules to the categorisation prompt (nothing else changed: same model, same inputs, temperature 0).
-- **Result:** _fill in from the two tables: pass count v1 -> v2, exact-match count v1 -> v2, and which rows changed._
+- **Result:** v1 14/14, v2 14/14 (pass and exact match). No rows changed, so v2 made no measurable difference on this test set.
 - **Honest note:** the "Expected" column is my own labelling convention (for example subscriptions = Bills). v2 spells that convention out, so a v2 gain shows the prompt now matches the convention, not that the model became smarter. If v2 did not help, or made a row worse, say so here.
 
-## D. End-to-end check on the deployed app - TO DO
-- [ ] Sample CSV runs end-to-end on Streamlit Community Cloud
-- [ ] Over-budget warning appears when the budget is below total spend
-- [ ] Downloaded CSV has no blank categories
+## D. End-to-end check on the deployed app
+- [x] Sample CSV runs end-to-end on Streamlit Community Cloud
+- [x] Over-budget warning appears when the budget is below total spend
+- [x] Downloaded CSV has no blank categories
