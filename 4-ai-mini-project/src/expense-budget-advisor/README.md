@@ -103,7 +103,7 @@ Settings: temperature `0`, JSON response mode, batches of up to 40 descriptions 
 > Groq retires models from time to time. The first model I tried, `llama-3.3-70b-versatile`, returned `404 model_not_found` and had to be replaced. If you see a 404, check Groq's current model list and set `GROQ_MODEL`.
 
 ## 5. Test results (pass / fail)
-Full details are in [`test-log.md`](test-log.md).
+Full details are in [View Test Log](4.mini-project/expense-budget-advisor/tests/test-log.md)
 
 **A. Offline logic tests (no API):** `python -m pytest tests -v` → `PASTE RESULT, e.g. 23 passed`.
 They cover validation errors, the UPI/account-number block, pandas totals, refund netting, budget gap, search and forecast, invalid AI JSON, API exceptions, and checks that only blank-category descriptions are sent to the AI.
