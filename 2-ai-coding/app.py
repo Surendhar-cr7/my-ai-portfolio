@@ -1,8 +1,7 @@
-
 import streamlit as st
 import pandas as pd
 
-from extraction import extract_invoice
+from extraction import process_invoice
 
 st.set_page_config(
     page_title="AI Invoice Extractor",
@@ -10,58 +9,90 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("📄 Invoice Data Extraction")
-st.write("Upload invoice text files and extract structured information.")
+st.title("📄 AI Invoice Data Extraction")
+
+st.write(
+    "Upload TXT or PDF invoice files and extract "
+    "structured information automatically."
+)
 
 st.info(
-    "This prototype uses Python regular expressions "
-    "for invoice extraction."
+    "This application uses Python regular expressions "
+    "and PDF text extraction to process invoices."
 )
 
 uploaded_files = st.file_uploader(
     "Upload invoice files",
-    type=["txt"],
+    type=["txt", "pdf"],
     accept_multiple_files=True
 )
 
 if uploaded_files:
+
     results = []
 
     for uploaded_file in uploaded_files:
-        invoice_text = uploaded_file.getvalue().decode(
-            "utf-8", errors="replace"
+
+        try:
+            result = process_invoice(uploaded_file)
+            results.append(result)
+
+        except Exception as e:
+            st.error(
+                f"Error processing {uploaded_file.name}: {e}"
+            )
+
+    if results:
+
+        df = pd.DataFrame(results)
+
+        st.subheader("📋 Extracted Invoice Details")
+
+        st.dataframe(
+            df,
+            use_container_width=True
         )
 
-        result = extract_invoice(invoice_text)
-        result["file_name"] = uploaded_file.name
-        results.append(result)
+        col1, col2, col3 = st.columns(3)
 
-    df = pd.DataFrame(results)
+        col1.metric(
+            "Invoices Processed",
+            len(df)
+        )
 
-    st.subheader("Extracted Invoice Details")
-    st.dataframe(df, use_container_width=True)
+        total = pd.to_numeric(
+            df["total_amount"],
+            errors="coerce"
+        ).sum()
 
-    col1, col2 = st.columns(2)
+        col2.metric(
+            "Total Amount",
+            f"₹{total:,.2f}"
+        )
 
-    col1.metric("Invoices Processed", len(df))
+        col3.metric(
+            "Successful Extractions",
+            df["invoice_number"].notna().sum()
+        )
 
-    total = pd.to_numeric(
-        df["total_amount"], errors="coerce"
-    ).sum()
+        st.subheader("📥 Download Results")
 
-    col2.metric("Total Amount", f"₹{total:,.2f}")
+        csv_data = df.to_csv(
+            index=False
+        ).encode("utf-8")
 
-    csv_data = df.to_csv(index=False).encode("utf-8")
-
-    st.download_button(
-        "Download Extracted CSV",
-        data=csv_data,
-        file_name="extracted_invoices.csv",
-        mime="text/csv"
-    )
+        st.download_button(
+            label="Download Extracted CSV",
+            data=csv_data,
+            file_name="extracted_invoices.csv",
+            mime="text/csv"
+        )
 
 else:
-    st.warning("Please upload invoice text files.")
+
+    st.warning(
+        "Please upload TXT or PDF invoice files."
+    )
 
     st.subheader("Sample Invoice Format")
 
