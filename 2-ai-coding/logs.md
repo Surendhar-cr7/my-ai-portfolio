@@ -1,4 +1,3 @@
-
 # AI Coding Logs – AI Invoice Data Extraction
 
 **Project:** AI-Assisted Invoice Data Extraction  
@@ -36,9 +35,6 @@
 - Invoice number
 - Invoice date
 - Customer name
-- Description
-- Quantity
-- Unit price
 - Total amount
 
 **AI Assistance:**
@@ -92,30 +88,13 @@ Added PDF processing support to the application.
 
 ## 5. OCR Integration
 
-**Objective:** Extract invoice information from scanned documents and images.
-
-**Tools Used:**
-- Tesseract OCR
-- Poppler
-- pytesseract
-- pdf2image
-- Pillow
+**Objective:** Find out how to read scanned documents and images.
 
 **AI Assistance:**
-- Explored OCR integration with Python.
-- Identified Tesseract as an OCR engine.
-- Configured Poppler for PDF-to-image conversion.
-- Explored image preprocessing.
+- Explored OCR with Tesseract, Poppler and pdf2image.
 
-**Improvement:**
-Prepared the application for scanned PDF and image invoice extraction.
-
-**Supported formats planned:**
-- TXT
-- PDF
-- PNG
-- JPG
-- JPEG
+**Result:**
+OCR is **not** included in the current code. The app reads TXT and text-based PDF files only.
 
 ---
 
@@ -137,9 +116,6 @@ Prepared the application for scanned PDF and image invoice extraction.
 | invoice_number | Unique invoice identifier |
 | invoice_date | Invoice date |
 | customer_name | Customer name |
-| description | Purchased item or service |
-| quantity | Item quantity |
-| unit_price | Price per unit |
 | total_amount | Invoice total |
 | file_name | Original uploaded filename |
 
@@ -167,24 +143,22 @@ Prepared the application for scanned PDF and image invoice extraction.
 | Lowest invoice | ₹3,500 |
 | Average invoice amount | ₹12,200 |
 
-**Note:** These are synthetic sample records. Verify the actual application output before marking the dataset test as passed.
+**Note:** These are synthetic records. The app's total (₹61,000) and all 5 rows were checked on 2026-12-16.
 
 ---
 
 ## 8. Application Testing
 
-**Objective:** Verify the application's extraction and processing functionality.
+Tested on 2026-12-16.
 
 | Test Case | Expected Result | Status |
 |---|---|---|
-| TXT invoice upload | Extract invoice details | Pending verification |
-| Multiple TXT uploads | Process multiple records | Pending verification |
-| Normal PDF upload | Extract PDF text | Pending verification |
-| Scanned PDF upload | Extract using OCR | Pending verification |
-| JPG invoice upload | Extract using OCR | Pending verification |
-| PNG invoice upload | Extract using OCR | Pending verification |
-| Missing invoice fields | Handle missing values | Pending verification |
-| CSV download | Generate structured CSV | Pending verification |
+| TXT invoice upload | Extract invoice details | Pass |
+| Multiple TXT uploads | Process 5 records, total ₹61,000 | Pass |
+| CSV download | 5 rows with correct values | Pass |
+| Normal PDF upload | Extract PDF text | Not tested |
+| Missing invoice fields | Handle missing values | Not tested |
+| Scanned PDF or image upload | Extract using OCR | Not supported yet |
 
 ---
 
@@ -196,7 +170,7 @@ Prepared the application for scanned PDF and image invoice extraction.
 | Tesseract command not recognised | Configured Tesseract executable |
 | pdfinfo command not recognised | Added Poppler to user PATH |
 | Old Streamlit interface displayed | Updated and saved app.py |
-| Different invoice formats | Added PDF and OCR processing support |
+| Different invoice formats | Added PDF text support |
 | Multiple invoice records | Used Pandas DataFrames |
 
 ---
@@ -210,11 +184,6 @@ Prepared the application for scanned PDF and image invoice extraction.
 | Streamlit | Web application |
 | Pandas | Data processing |
 | PyPDF | PDF text extraction |
-| pytesseract | OCR integration |
-| pdf2image | PDF page conversion |
-| Pillow | Image processing |
-| Tesseract | OCR engine |
-| Poppler | PDF utilities |
 
 ---
 
@@ -225,8 +194,8 @@ Prepared the application for scanned PDF and image invoice extraction.
 3. Reviewed and modified the generated code.
 4. Developed the Streamlit interface.
 5. Integrated PDF processing.
-6. Configured Tesseract and Poppler.
-7. Explored scanned invoice extraction using OCR.
+6. Explored Tesseract and Poppler for OCR (not included in the current code).
+7. Checked which file types the code supports.
 8. Tested the application using synthetic invoice data.
 9. Identified errors and improved the implementation.
 10. Documented development activities and testing results.
@@ -237,7 +206,8 @@ Prepared the application for scanned PDF and image invoice extraction.
 
 - Groq AI integration for intelligent invoice extraction.
 - Support for different invoice layouts.
-- Improved OCR accuracy.
+- OCR support for scanned invoices and images.
+- Extraction of description, quantity and unit price.
 - Invoice duplicate detection.
 - Customer-wise invoice analytics.
 - Monthly invoice reports.
@@ -255,7 +225,6 @@ Through this project, I improved my understanding of:
 - Regular expressions.
 - Pandas DataFrames.
 - PDF text extraction.
-- Optical Character Recognition (OCR).
 - File upload and processing.
 - Python debugging.
 - Input validation and error handling.
@@ -273,4 +242,4 @@ This project demonstrates AI-assisted software development through an invoice da
 
 The application aims to convert invoice documents into structured information that can be downloaded and analysed.
 
-The project provides practical experience in Python programming, document processing, OCR integration, data validation and AI-assisted coding.
+The project provides practical experience in Python programming, document processing, data validation and AI-assisted coding.
