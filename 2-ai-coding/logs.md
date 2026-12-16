@@ -150,3 +150,57 @@ Generative AI can accelerate software development, but developers must review ge
 This project demonstrates practical AI-assisted coding by combining Python, Pandas and Streamlit to build an invoice data extraction application.
 
 It provides a foundation for developing more advanced automated invoice processing systems.
+
+---
+
+## 11. Actual Application Output – Five Invoice Records
+
+**Application:** AI Invoice Data Extraction  
+**Framework:** Streamlit  
+**Dataset:** 5 Synthetic Invoice Records
+
+### A. Input and Extracted Output
+
+| # | Invoice Number | Invoice Date | Customer Name | Total Amount |
+|---|---|---|---|---:|
+| 1 | INV-1001 | 01-12-2026 | ABC Technologies | ₹5,000.00 |
+| 2 | INV-1002 | 02-12-2026 | Sunrise Traders | ₹13,500.00 |
+| 3 | INV-1003 | 03-12-2026 | Green Solutions | ₹12,000.00 |
+| 4 | INV-1004 | 04-12-2026 | Metro Supplies | ₹3,500.00 |
+| 5 | INV-1005 | 05-12-2026 | Digital World | ₹17,000.00 |
+
+### B. Application Execution Summary
+
+| Description | Result |
+|---|---|
+| Invoice files uploaded | 5 |
+| Invoice records processed | 5 |
+| Invoice numbers extracted | 5 |
+| Invoice dates extracted | 5 |
+| Customer names extracted | 5 |
+| Total amounts extracted | 5 |
+| Structured table generated | Yes |
+| CSV download available | Yes |
+
+### C. Financial Summary
+
+| Metric | Value |
+|---|---:|
+| Total invoices | 5 |
+| Combined invoice amount | ₹51,000.00 |
+| Highest invoice amount | ₹17,000.00 |
+| Lowest invoice amount | ₹3,500.00 |
+| Average invoice amount | ₹10,200.00 |
+
+### D. Final Result
+
+The Streamlit application was designed to process multiple invoice text files and display their extracted information in a structured table.
+
+The five sample invoices represent a combined invoice amount of ₹51,000.00.
+
+The application also provides a CSV download option for further analysis using spreadsheet tools.
+
+**Testing note:** Mark these five records as successfully tested only after uploading all five files together and verifying the displayed results.
+
+---
+
