@@ -17,7 +17,7 @@ st.write(
 )
 
 st.info(
-    "Supports regular expressions, PDF text extraction "
+    "Supports Python regular expressions, PDF text extraction "
     "and OCR for scanned invoices."
 )
 
@@ -50,10 +50,7 @@ if uploaded_files:
 
         st.subheader("📋 Extracted Invoice Details")
 
-        st.dataframe(
-            df,
-            use_container_width=True
-        )
+        st.dataframe(df, use_container_width=True)
 
         col1, col2, col3 = st.columns(3)
 
@@ -64,10 +61,7 @@ if uploaded_files:
             errors="coerce"
         ).sum()
 
-        col2.metric(
-            "Total Amount",
-            f"₹{total:,.2f}"
-        )
+        col2.metric("Total Amount", f"₹{total:,.2f}")
 
         col3.metric(
             "Invoice Numbers Extracted",
@@ -76,9 +70,7 @@ if uploaded_files:
 
         st.subheader("📥 Download Results")
 
-        csv_data = df.to_csv(
-            index=False
-        ).encode("utf-8")
+        csv_data = df.to_csv(index=False).encode("utf-8")
 
         st.download_button(
             "Download Extracted CSV",
