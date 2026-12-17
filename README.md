@@ -1,237 +1,289 @@
 
-# Surendhar B | My AI Portfolio
+<div align="center">
 
-### Generative AI • Python Development • Prompt Engineering • AI Applications
+# ✨ SUR E N D H A R B
 
-I build practical AI-powered applications, experiment with prompt engineering, debug AI-generated code, and validate AI outputs through testing and human verification.
+### GENERATIVE AI DEVELOPER PORTFOLIO
 
-This portfolio showcases my hands-on work as part of the **T.I.M.E. Generative AI Module — Batch TI10**, including real-world mini-projects, AI-assisted development, productivity workflows, and responsible AI practices.
+**Building intelligent applications. Exploring AI. Turning ideas into reality.**
 
-<p align="left">
-  <a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio">
-  </a>
+I develop practical AI-powered applications using Python, Generative AI, and modern development tools.
+
+<br>
+
+<a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
+  <img src="https://img.shields.io/badge/🌐_VISIT_PORTFOLIO-2563EB?style=for-the-badge" alt="Portfolio">
+</a>
+<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
+  <img src="https://img.shields.io/badge/🚀_LIVE_PROJECT-16A34A?style=for-the-badge" alt="Live Project">
+</a>
+<a href="https://github.com/Surendhar-cr7">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" alt="GitHub">
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square">
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square">
+
+<br><br>
+
+**T.I.M.E. Generative AI Module · Batch TI10**
+
+</div>
+
+---
+
+## 👋 About Me
+
+Hi, I'm **Surendhar B**.
+
+I'm passionate about exploring Generative AI and developing practical applications that solve real-world problems.
+
+My work focuses on combining AI capabilities with reliable programming, structured prompting, and human verification.
+
+<table>
+<tr>
+<td width="50%">
+
+### 🧠 AI & Innovation
+
+- Prompt Engineering
+- LLM Integration
+- AI Output Validation
+- Responsible AI
+
+</td>
+<td width="50%">
+
+### 💻 Development
+
+- Python Programming
+- Streamlit Applications
+- Pandas & Data Analysis
+- Debugging & Testing
+
+</td>
+</tr>
+</table>
+
+> My philosophy: AI can accelerate development, but human judgement and testing determine the quality of the result.
+
+---
+
+# 🚀 FEATURED PROJECTS
+
+## 01 · Personal Expense Budget Advisor
+
+<p align="center">
   <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-    <img src="https://img.shields.io/badge/Live_App-Expense_Advisor-16A34A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Advisor">
-  </a>
-  <a href="https://github.com/Surendhar-cr7">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="4-ai-mini-project/samples/1-preview.png" width="100%" alt="Expense Budget Advisor">
   </a>
 </p>
+
+**An AI-powered application that transforms expense transactions into organised spending insights and practical budget recommendations.**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/Groq_API-F55036?logoColor=white" alt="Groq API">
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?logo=github&logoColor=white" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/Groq_API-F55036">
 </p>
 
----
+### ✨ Key Features
 
-## 👨‍💻 About Me
+| Feature | Description |
+|---|---|
+| 📂 CSV Upload | Import expense transactions |
+| 🤖 AI Categorisation | Categorise transactions with missing categories |
+| 📊 Budget Analysis | Calculate spending and remaining budget |
+| 💡 Smart Advice | Generate practical saving suggestions |
+| 📈 Forecasting | Estimate future spending using a run-rate |
+| 🔎 Expense Search | Search and filter transactions |
+| 📥 CSV Export | Download categorised expense records |
 
-I'm **Surendhar B**, a learner exploring Generative AI through practical projects and hands-on experimentation.
+### ⚙️ How It Works
 
-My focus is on understanding how AI can solve everyday problems, developing useful applications, and ensuring that AI-generated results are reliable.
+```text
+       CSV UPLOAD
+            │
+            ▼
+    DATA VALIDATION
+            │
+            ▼
+     GROQ AI MODEL
+   Expense Categorisation
+            │
+            ▼
+      PANDAS ENGINE
+   Accurate Calculations
+            │
+            ▼
+      AI ADVISOR
+   Saving Recommendations
+            │
+            ▼
+    VISUAL DASHBOARD
+   Charts • Reports • Export
+```
 
-### What I Work On
+### 🖼️ Application Gallery
 
-- Prompt engineering and prompt optimisation.
-- Python development and AI-assisted debugging.
-- Large Language Model (LLM) API integration.
-- Data processing and automated analysis.
-- AI output verification and testing.
-- Building interactive applications with Streamlit.
-- Responsible and transparent AI development.
+<table>
+<tr>
+<td width="50%">
+<img src="4-ai-mini-project/samples/2-budget-and-categories.png" width="100%" alt="Budget Overview">
+<p align="center"><b>📊 Budget Overview</b></p>
+</td>
+<td width="50%">
+<img src="4-ai-mini-project/samples/3-advice-and-forecast.png" width="100%" alt="AI Budget Advice">
+<p align="center"><b>🤖 AI Advice & Forecast</b></p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img src="4-ai-mini-project/samples/4-categorised-sheet.png" width="100%" alt="Categorised Transactions">
+<p align="center"><b>📋 Transactions</b></p>
+</td>
+<td width="50%">
+<img src="4-ai-mini-project/samples/5-search.png" width="100%" alt="Expense Search">
+<p align="center"><b>🔎 Expense Search</b></p>
+</td>
+</tr>
+</table>
 
-**My approach:** I use AI as a development assistant, not an unquestioned source of truth. I review, test, debug, and verify the results before considering the work complete.
+### 🛡️ Responsible AI
 
----
+- All financial calculations are handled by Python and Pandas.
+- AI-generated categories are distinguishable from user-provided categories.
+- Recommendations are general budgeting suggestions.
+- Users are warned against uploading sensitive personal information.
+- Forecast assumptions and limitations are communicated.
 
-## 🚀 Featured Projects
+<div align="center">
 
-### 01. Personal Expense Budget Advisor
+<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
+  <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_APPLICATION-16A34A?style=for-the-badge">
+</a>
 
-**Generative AI · Python · Streamlit · Pandas · Groq API**
+<a href="4-ai-mini-project/">
+  <img src="https://img.shields.io/badge/📁_VIEW_SOURCE_CODE-2563EB?style=for-the-badge">
+</a>
 
-An AI-powered expense analysis application that transforms transaction data into organised spending categories, budget insights, and practical saving recommendations.
+</div>
 
-[![Launch Application](https://img.shields.io/badge/Launch-Live_Application-success?style=for-the-badge&logo=streamlit)](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
-
-![Expense application preview](4-ai-mini-project/samples/1-preview.png)
-
-### The Problem
-
-People often struggle to understand where their monthly money goes. Manually organising transactions and identifying spending patterns can be time-consuming.
-
-### The Solution
-
-I developed an interactive application that uses AI for expense categorisation and Python-based calculations for accurate financial analysis.
-
-### How It Works
-
-1. **Upload:** Import monthly expense transactions through a CSV file or use sample data.
-2. **Categorise:** Groq API with `openai/gpt-oss-120b` categorises transactions with missing categories using the `categorise_v2` prompt.
-3. **Calculate:** Pandas performs financial calculations, including category totals, budget utilisation, and refund-adjusted spending.
-4. **Analyse:** The application generates saving recommendations based on calculated spending.
-5. **Visualise:** Users can explore charts, search transactions, apply filters, and download categorised records.
-
-### Key Features
-
-- CSV upload and sample data.
-- AI-powered expense categorisation.
-- Automatic budget tracking.
-- Category-wise spending analysis.
-- Refund-adjusted net spending.
-- AI-generated saving suggestions.
-- Monthly spending projections.
-- Search and filtering.
-- Downloadable transaction reports.
-
-### Application Screenshots
-
-**Budget Overview and Category Breakdown**
-
-![Budget overview](4-ai-mini-project/samples/2-budget-and-categories.png)
-
-**AI Recommendations and Spending Forecast**
-
-![AI recommendations](4-ai-mini-project/samples/3-advice-and-forecast.png)
-
-**Categorised Transactions**
-
-![Categorised transactions](4-ai-mini-project/samples/4-categorised-sheet.png)
-
-**Search and Filter Expenses**
-
-![Expense search](4-ai-mini-project/samples/5-search.png)
-
-### Responsible AI
-
-- Financial calculations remain within Python and Pandas.
-- AI-generated categories are identified separately from user-provided categories.
-- Recommendations are presented as general budgeting suggestions.
-- Users are warned against uploading sensitive personal or financial information.
-- Forecasts communicate their limitations and assumptions.
-
-### Project Resources
-
-- [Live Application](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
-- [Source Code and Documentation](4-ai-mini-project/)
-- [Sample Input and Output](4-ai-mini-project/samples/sample-input-output.md)
-
-> Note: The application uses Streamlit's free hosting tier. Initial loading may take a few seconds.
+<sub>Hosted on Streamlit's free tier. Initial loading may take a few seconds.</sub>
 
 ---
 
-### 02. AI Invoice Data Extraction
+## 02 · AI Invoice Data Extraction
 
-**Python · Streamlit · Generative AI**
+**AI-assisted invoice processing and structured information extraction using Python and Streamlit.**
 
-An AI-assisted invoice data extraction application developed to explore document processing and structured information extraction.
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white">
+  <img src="https://img.shields.io/badge/Generative_AI-7C3AED">
+</p>
 
-**Highlights**
+### Highlights
 
 - AI-assisted invoice processing.
 - Python-based application development.
 - Interactive Streamlit interface.
-- Experimentation with AI-generated structured outputs.
+- Experimentation with structured AI outputs.
 
-**Project Resources**
+<div align="center">
 
-- [Live Invoice Application](https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/)
-- [Source Code and Development Documentation](2-ai-coding/)
+<a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/">
+  <img src="https://img.shields.io/badge/🚀_OPEN_INVOICE_APPLICATION-2563EB?style=for-the-badge">
+</a>
 
----
+<a href="2-ai-coding/">
+  <img src="https://img.shields.io/badge/📁_SOURCE_CODE-181717?style=for-the-badge&logo=github">
+</a>
 
-## 🧠 Skills & Practical Experience
-
-| Area | Experience |
-|---|---|
-| Prompt Engineering | Improving prompts using clear instructions, constraints, and output formats. |
-| Python Development | Writing, debugging, and improving Python applications. |
-| Generative AI | Integrating LLMs into practical applications using APIs. |
-| Data Analysis | Processing and analysing transaction data using Pandas. |
-| AI Validation | Checking generated information, dates, numbers, and recommendations. |
-| Application Development | Building interactive applications using Streamlit. |
-| Testing | Evaluating prompts, testing application behaviour, and documenting failures. |
-| Responsible AI | Considering accuracy, privacy, transparency, and model limitations. |
+</div>
 
 ---
 
-## 📂 Explore My Work
+# 🧰 TECHNOLOGY STACK
 
-| Section | Description |
-|---|---|
-| 📝 [01 — Prompt Engineering](1-prompt-templates/prompts.md) | Five practical tasks comparing original prompts, improved prompts, and evaluation scores. |
-| 🐛 [02 — AI-Assisted Coding](2-ai-coding/) | Python development, invoice extraction, debugging records, and testing documentation. |
-| 📋 [03 — AI for Productivity](3-productivity/) | AI-generated summaries, professional emails, and presentation outlines with verification notes. |
-| 💰 [04 — AI Mini-Project](4-ai-mini-project/) | Expense Budget Advisor, workflow, prompts, screenshots, testing, and Responsible AI documentation. |
-| 🪞 [05 — Reflection](5-reflection.md) | Lessons learned, challenges, AI limitations, and future improvements. |
+<div align="center">
 
----
+| Technology | Purpose |
+|:---:|:---|
+| <img src="https://skillicons.dev/icons?i=python" width="35"> **Python** | Application development |
+| <img src="https://skillicons.dev/icons?i=git" width="35"> **Git** | Version control |
+| <img src="https://skillicons.dev/icons?i=github" width="35"> **GitHub** | Source management |
+| **Streamlit** | Interactive applications |
+| **Pandas** | Data analysis |
+| **Groq API** | LLM integration |
 
-## 🛠️ Technology Stack
-
-| Technology | Application |
-|---|---|
-| Python | Core programming and application logic |
-| Streamlit | Interactive web applications |
-| Pandas | Data processing and financial calculations |
-| Groq API | Large Language Model integration |
-| GitHub | Version control and project management |
-| GitHub Pages | Portfolio website hosting |
+</div>
 
 ---
 
-## 📈 What I Learned
+# 📚 EXPLORE MY COURSEWORK
 
-Working on these projects helped me understand that building useful AI applications requires more than connecting an API or writing a prompt.
-
-My biggest lessons:
-
-- **AI needs direction:** Structured prompts improve the quality and consistency of generated outputs.
-- **AI-generated code needs review:** Generated solutions can contain bugs, outdated models, or incorrect assumptions.
-- **Calculations need deterministic logic:** Important numerical operations should be handled by code rather than relying on an LLM.
-- **Testing matters:** Outputs must be evaluated against actual requirements.
-- **Transparency builds trust:** Users should know which information is AI-generated and which is calculated.
-- **Responsible AI is essential:** Privacy, reliability, and limitations should be considered during development.
-
-> AI can accelerate development, but human judgement, critical thinking, and proper testing determine the quality of the final result.
+| Module | Work |
+|:---|:---|
+| 📝 **01 · Prompt Engineering** | [Explore prompts](1-prompt-templates/prompts.md) |
+| 🐛 **02 · AI-Assisted Coding** | [Explore coding work](2-ai-coding/) |
+| 📋 **03 · AI Productivity** | [Explore productivity tasks](3-productivity/) |
+| 💰 **04 · AI Mini-Project** | [Explore expense advisor](4-ai-mini-project/) |
+| 🪞 **05 · Reflection** | [Read my reflection](5-reflection.md) |
 
 ---
 
-## 🎯 Future Learning Goals
+# 📈 WHAT I'VE LEARNED
 
-I'm continuing to explore:
+- **Prompt Engineering:** Writing structured prompts to improve AI outputs.
+- **AI Development:** Using AI tools to accelerate coding while checking generated solutions.
+- **Debugging:** Identifying and correcting errors in AI-generated Python code.
+- **Data Processing:** Keeping numerical calculations reliable through Pandas.
+- **Validation:** Checking AI-generated information against actual requirements.
+- **Responsible AI:** Understanding privacy, accuracy, and model limitations.
+
+> "Build with AI. Verify with logic. Improve through experimentation."
+
+---
+
+# 🎯 WHAT'S NEXT?
+
+I'm continuing to develop my skills in:
 
 - Advanced Python development.
 - Generative AI and LLM applications.
-- Prompt engineering and evaluation.
-- AI-powered automation.
-- Software testing and application reliability.
-- Building practical, user-friendly AI solutions.
+- AI automation and integration.
+- Prompt evaluation and testing.
+- Reliable software development.
 
 ---
 
-## 🤝 Connect With Me
+# 🤝 LET'S CONNECT
 
-I'm interested in exploring opportunities and learning more about Generative AI, Python development, and practical AI applications.
+<div align="center">
 
-<p align="left">
-  <a href="https://github.com/Surendhar-cr7">
-    <img src="https://img.shields.io/badge/GitHub-Surendhar--cr7-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-  </a>
-</p>
+### Interested in AI, Python, and building practical applications?
 
----
+<a href="https://github.com/Surendhar-cr7">
+  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github">
+</a>
 
-<p align="center">
-  <strong>Built with curiosity, experimentation, and continuous learning.</strong>
-  <br>
-  <sub>T.I.M.E. Generative AI Module · Batch TI10</sub>
-</p>
+<a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome">
+</a>
+
+<br><br>
+
+**THANK YOU FOR VISITING MY PORTFOLIO!**
+
+<sub>Designed with curiosity · Built through experimentation · Improved through learning</sub>
+
+**© 2026 Surendhar B**
+
+</div>
