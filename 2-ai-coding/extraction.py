@@ -32,7 +32,8 @@ def extract_invoice_details(text):
         "invoice_number": r"Invoice\s*(?:No|Number|#)\s*[:#-]?\s*([A-Za-z0-9/-]+)",
         "invoice_date": r"Date\s*[:#-]?\s*(\d{4}-\d{2}-\d{2}|\d{2}-\d{2}-\d{4})",
         "customer_name": r"Customer\s*[:#-]?\s*(.+)",
-        "total_amount": r"Total\s*[:#-]?\s*(?:INR|Rs\.?|₹)?\s*([\d,]+(?:\.\d{1,2})?)",
+        # Skips "Subtotal", "Sub Total" and "Sub-Total"
+        "total_amount": r"\b(?<!Sub )(?<!Sub-)Total\s*[:#-]?\s*(?:INR|Rs\.?|₹)?\s*([\d,]+(?:\.\d{1,2})?)",
     }
 
     result = {}
