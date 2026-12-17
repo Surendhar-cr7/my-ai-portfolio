@@ -3,10 +3,10 @@
 Five best prompts. Each has the original weak prompt, the improved prompt and a measured result.
 
 ## How I measured
-For each task I ran the weak prompt and the improved prompt in the same AI tool, then scored each answer against a 5-point checklist (1 point per item met). I also counted how many re-prompts I needed before the answer was usable.
+For each task I ran the weak prompt and the improved prompt in the same AI tool, then scored each answer against a 5-point checklist (1 point per item met).
 
-**AI tool used:** Gemini / ChatGPT  
-**Date:** December 15, 2026
+**AI tool used:** ChatGPT, Claude, Gemini and Groq  
+**Date:** December 17, 2026
 
 ---
 
@@ -28,9 +28,30 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 | | Weak | Improved |
 | :--- | :--- | :--- |
 | **Checklist score (out of 5)** | 2 / 5 | 5 / 5 |
-| **Re-prompts needed** | 2 | 0 |
 
 **What changed and why:** role, audience, exact length, output format, and a rule against adding outside facts.
+
+**Weak output:**
+
+~~~~
+Beginners often struggle with personal budgeting because small, everyday costs—like food delivery, ride-hailing, and subscriptions—pile up untracked. To fix this and catch overspending before it's too late, the article recommends three habits:
+
+* Categorise transactions into fixed needs, variable wants, and savings to spot spending leaks early.
+* Automate tracking using a simple spreadsheet or lightweight app to cut down on manual effort and flag categories exceeding 30% of your monthly income.
+* Review spending weekly rather than monthly so you can adjust your habits in real time.
+~~~~
+
+**Improved output:**
+
+~~~~
+* Beginners fail at budgeting because small daily expenses go untracked until the month ends.
+* Untracked costs often include food delivery, ride-hailing, and recurring subscriptions.
+* Categorising transactions into fixed needs, variable wants, and savings identifies spending leaks early.
+* Automating tracking with a spreadsheet or app reduces effort and flags categories exceeding 30% of income.
+* Reviewing spending weekly instead of monthly helps adjust habits before overspending occurs.
+
+Key takeaway: Track, categorise, and review small expenses weekly using automated tools to stop overspending before it happens.
+~~~~
 
 ---
 
@@ -52,10 +73,29 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 
 | | Weak | Improved |
 | :--- | :--- | :--- |
-| **Checklist score (out of 5)** | 2 / 5 | 5 / 5 |
-| **Re-prompts needed** | 2 | 0 |
+| **Checklist score (out of 5)** | 1 / 5 | 5 / 5 |
 
 **What changed and why:** fixed category list, tie-break rules, strict output format.
+
+**Weak output:**
+
+~~~~
+| Expense | Category |
+|---|---|
+| Swiggy order | Food & Dining |
+| Uber ride | Transport |
+| Netflix subscription | Entertainment |
+| Apollo Pharmacy | Health |
+| Myntra shirt | Shopping |
+
+This assumes the Swiggy order was food; an Instamart order would usually go under Groceries.
+~~~~
+
+**Improved output:**
+
+~~~~
+[{"item": "Swiggy order", "category": "Food"}, {"item": "Uber ride", "category": "Travel"}, {"item": "Netflix subscription", "category": "Bills"}, {"item": "Apollo Pharmacy", "category": "Health"}, {"item": "Myntra shirt", "category": "Shopping"}]
+~~~~
 
 ---
 
@@ -73,10 +113,48 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 
 | | Weak | Improved |
 | :--- | :--- | :--- |
-| **Checklist score (out of 5)** | 2 / 5 | 5 / 5 |
-| **Re-prompts needed** | 2 | 0 |
+| **Checklist score (out of 5)** | 1 / 5 | 5 / 5 |
 
 **What changed and why:** sender, receiver, purpose, length limit, and a no-invention rule.
+
+**Weak output (shortened; this was the reply after I asked for text I could copy):**
+
+~~~~
+Below is the full email text you can copy and paste into your email client.
+Just replace the bracketed placeholders with your own details.
+
+Subject: Update on My Project – Progress, Challenges, and Next Steps
+
+Hi [Trainer’s Name],
+
+I hope you’re doing well. I wanted to share a brief update on the [Project Title/Topic] that I’ve been working on under your guidance, and to outline a few items where I could use your feedback.
+
+[...]
+
+Recent Achievements
+Integrated the new API endpoint, reducing data retrieval time by ~35%.
+Implemented responsive UI components that passed cross‑device testing.
+Received positive preliminary feedback from the pilot users (see summary in the attached file).
+
+[...]
+
+Best regards,
+
+[Your Full Name]
+~~~~
+
+**Improved output:**
+
+~~~~
+Subject: GitHub Portfolio Submission and Request for Demo Slot This Week
+Dear [Trainer’s Name],
+I hope you are well. Please find my portfolio at the following link: [GITHUB LINK].
+I would greatly appreciate the opportunity to present a brief demo of my work sometime this week at your convenience. Could you let me know a suitable slot?
+Thank you for your guidance and support.
+Best regards,
+Surendhar B
+[Your Contact Information]
+~~~~
 
 ---
 
@@ -89,10 +167,11 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 
 **Improved prompt**
 
-    Here is a Python function and the problem I see (expected output vs actual output).
+    You are a Python debugging assistant. My code uses the Groq API.
+
     1. Explain in under 100 words what is wrong and why.
-    2. Show the fixed function, changing as little as possible.
-    3. Give one test input with the expected output.
+    2. Show the fixed function, changing as little as possible. Use the model "openai/gpt-oss-120b", which works in my project. Do not suggest any other model.
+    3. Give one test input with the expected output. The function should return only one of: Food, Travel, Bills, Shopping, Health, Other.
 
     CODE:
     def get_category(client, item):
@@ -110,12 +189,108 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 
 | | Weak | Improved |
 | :--- | :--- | :--- |
-| **Checklist score (out of 5)** | 2 / 5 | 5 / 5 |
-| **Re-prompts needed** | 1 | 0 |
+| **Checklist score (out of 5)** | 0 / 5 | 5 / 5 |
 
-**What changed and why:** gave the expected vs actual behaviour and asked for a structured, minimal answer.
+**What changed and why:** gave the expected and actual behaviour and asked for a structured, minimal answer. My first improved prompt scored 4 / 5 because the AI suggested mixtral-8x7b-32768, which is also retired. I then named the working model and the allowed categories.
 
----
+**Weak output (shortened to the code):**
+
+~~~~
+# -------------------------------------------------
+# 1️⃣  Install the OpenAI (or compatible) client
+# -------------------------------------------------
+# pip install openai   # run once in your environment
+
+
+# -------------------------------------------------
+# 2️⃣  Import and initialise the client
+# -------------------------------------------------
+from openai import OpenAI
+
+# If you are using the official OpenAI API:
+client = OpenAI(api_key="YOUR_OPENAI_API_KEY")
+
+# ── If you are hitting a self‑hosted / proxy endpoint (e.g., Ollama, Groq, etc.)
+# client = OpenAI(
+#     api_key="YOUR_API_KEY",               # can be any placeholder string
+#     base_url="http://localhost:11434/v1"  # change to your server’s base URL
+# )
+# -------------------------------------------------
+
+
+# -------------------------------------------------
+# 3️⃣  Build the messages payload
+# -------------------------------------------------
+# The API expects a *list* of dicts, each with a "role" and "content".
+# Example (feel free to replace with your own conversation):
+messages = [
+    {"role": "system", "content": "You are a helpful assistant."},
+    {"role": "user",   "content": "Explain the difference between lists and tuples in Python."},
+]
+
+# -------------------------------------------------
+# 4️⃣  Make the request
+# -------------------------------------------------
+try:
+    response = client.chat.completions.create(
+        model="llama3-8b-8192",   # keep the exact model name you want to use
+        messages=messages,        # ← the list defined above
+        temperature=0.7,          # optional – tweak creativity
+        max_tokens=1024,          # optional – limit the response length
+    )
+except Exception as exc:
+    # A helpful error message if something goes wrong
+    raise RuntimeError(f"Chat completion request failed: {exc}")
+
+# -------------------------------------------------
+# 5️⃣  Extract and print the assistant’s reply
+# -------------------------------------------------
+assistant_reply = response.choices[0].message.content
+print("\nAssistant:", assistant_reply)
+~~~~
+
+**Improved output:**
+
+~~~~
+1. What’s wrong (≤ 100 words)
+The function calls the decommissioned model llama3-8b-8192; Groq returns a 404 Not Found, so the request fails before any text is generated. Because the wrong model is used, you never get a category string.
+
+2. Fixed function (minimal change, using the required model)
+
+def get_category(client, item):
+    # Ask the model to return only one of the allowed categories
+    system_msg = {
+        "role": "system",
+        "content": (
+            "Classify the expense description into exactly one of the following categories: "
+            "Food, Travel, Bills, Shopping, Health, Other. Respond with only the category name."
+        ),
+    }
+
+    res = client.chat.completions.create(
+        model="openai/gpt-oss-120b",            # ← changed model name only
+        messages=[system_msg, {"role": "user", "content": item}],
+    )
+    # Strip whitespace/newlines just in case
+    return res.choices[0].message.content.strip()
+
+3. Test input & expected output
+
+item = "Bought a train ticket from Berlin to Munich for €45."
+print(get_category(client, item))
+~~~~
+
+**Follow-up (1):** the expected output was missing from my copy of the reply, so I asked: "What is the expected output for your test input?"
+
+~~~~
+The expected output for the test input
+
+item = "Bought a train ticket from Berlin to Munich for €45."
+
+is:
+
+Travel
+~~~~
 
 ## Prompt 5: Slide outline for my demo
 
@@ -132,9 +307,53 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 | | Weak | Improved |
 | :--- | :--- | :--- |
 | **Checklist score (out of 5)** | 1 / 5 | 5 / 5 |
-| **Re-prompts needed** | 2 | 0 |
 
 **What changed and why:** exact structure, length per slide, and no-invention rule.
+
+**Weak output (slightly shortened):**
+
+~~~~
+I’m happy to help you put together a slide deck, but I’ll need a bit more information about your project so the slides are accurate and useful.
+Could you let me know:
+
+1. Project title / brief description – What is the project about?
+2. Goal of the presentation – Is it a project overview, a technical deep‑dive, a pitch for funding, a demo for stakeholders, etc.?
+3. Key sections you’d like to include
+4. Number of slides – Roughly how many slides do you need?
+5. Audience – Peers, professors, investors, clients, non‑technical executives?
+6. Any specific data, figures, or visuals
+7. Preferred style (optional)
+~~~~
+
+**Improved output:**
+
+~~~~
+Slide 1 – Problem
+* Manual expense tracking is time‑consuming and error‑prone.
+* Users cannot quickly see how spending is distributed across categories.
+
+Slide 2 – Solution
+* AI‑powered Streamlit app automatically categorises each expense entry.
+* Pandas aggregates categorized data to show real‑time totals per category.
+
+Slide 3 – Demo
+* Upload a CSV / type transactions → instant AI categorisation.
+* Dashboard displays category totals and visual summary.
+
+Slide 4 – Testing
+* Validation against a manually labelled test set shows high categorisation accuracy.
+* Performance measured on [ADD RESULT] transactions per second.
+
+Slide 5 – Responsible AI
+* Prompt design limits biased or inappropriate category suggestions.
+* Option for user‑override and feedback loop to continuously improve the model.
+
+Slide 6 – Next Steps
+* Integrate additional data sources (bank APIs, receipts).
+* Deploy a lightweight fine‑tuned model to reduce latency and cost.
+~~~~
+
+Note: the app has no user override or feedback loop. The AI added this, so I did not use it.
 
 ---
 
@@ -143,9 +362,9 @@ For each task I ran the weak prompt and the improved prompt in the same AI tool,
 | Prompt | Weak score | Improved score |
 | :--- | :--- | :--- |
 | 1. Summary | 2 / 5 | 5 / 5 |
-| 2. Categorise | 2 / 5 | 5 / 5 |
-| 3. Email | 2 / 5 | 5 / 5 |
-| 4. Debug | 2 / 5 | 5 / 5 |
+| 2. Categorise | 1 / 5 | 5 / 5 |
+| 3. Email | 1 / 5 | 5 / 5 |
+| 4. Debug | 0 / 5 | 5 / 5 |
 | 5. Slide outline | 1 / 5 | 5 / 5 |
 
-**One thing I noticed:** Weak prompts caused the AI to add conversational filler, invent details, or use inconsistent formatting (such as prose instead of raw JSON in Prompt 2), requiring 1–2 follow-up corrections—whereas adding strict format rules, allowed categories, and no-invention constraints produced usable outputs on the first try.
+**One thing I noticed:** Weak prompts gave answers in the wrong format, asked for more details, or added things that were not true. Clear rules and formats fixed most of this, but the AI still has to be checked: my first improved reply for prompt 4 and the one for prompt 5 still had mistakes.
