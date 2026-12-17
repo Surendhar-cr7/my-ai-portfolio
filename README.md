@@ -1,107 +1,104 @@
-<div align="center">
+# My AI Portfolio
 
-# Surendhar B
+> Practical generative AI work: prompt refinement, debugging AI-written code, fact-checking AI outputs, and a working AI app.
 
-### AI & Python Developer
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![Groq API](https://img.shields.io/badge/Groq_API-F55036)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=github&logoColor=white)
 
-**Generative AI · Python · Prompt Engineering · Application Development**
+**Student name:** Surendhar B  
+**Course / Batch:** T.I.M.E. Generative AI Module — Batch TI10  
+**GitHub username:** [@Surendhar-cr7](https://github.com/Surendhar-cr7)  
+**Portfolio website:** [surendhar-cr7.github.io/my-ai-portfolio](https://surendhar-cr7.github.io/my-ai-portfolio/)  
+**Live mini-project:** [Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
+**Live invoice app:** [AI Invoice Data Extraction](https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/)
 
-<br>
+### 🚀 [Try the live app: Personal Expense Budget Advisor](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
 
-<a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-  <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-</a>
-<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-  <img src="https://img.shields.io/badge/EXPENSE_ADVISOR-16A34A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Advisor">
-</a>
-<a href="https://github.com/Surendhar-cr7">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" alt="GitHub">
-</a>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-<img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square" alt="Groq API">
-<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
-
-<br><br>
-
-**T.I.M.E. Generative AI Module · Batch TI10**
-
-</div>
+*The app is hosted on a free plan, so the first load can take a few seconds to wake up.*
 
 ---
 
-## About Me
+## About
 
-I'm **Surendhar B**, a developer focused on Python and practical Generative AI applications. Most of my work revolves around writing structured prompts, wiring LLMs into simple web interfaces, debugging generated code, and validating outputs with deterministic logic and tests.
+This repository holds my individual coursework and mini-project for the T.I.M.E. Generative AI Module. It covers prompt testing, debugging AI-written Python code, checking AI-generated office drafts, and building a working expense tracker app.
 
-| AI & Innovation | Development |
-| :--- | :--- |
-| Prompt Engineering | Python Programming |
-| LLM Integration | Streamlit Applications |
-| AI Output Validation | Pandas & Data Analysis |
-| Responsible AI & Privacy Guardrails | Debugging & Automated Testing |
-
-> AI speeds up development. Testing and human judgement make it reliable.
+**How I used AI:** I used AI tools (including Claude) as a helper, and I tested, debugged and verified the outputs myself.
 
 ---
 
-## Featured Projects
+## Featured Project: Personal Expense Budget Advisor
 
-### 01. Personal Expense Budget Advisor
+![Preview of uploaded expenses](4-ai-mini-project/samples/1-preview.png)
 
-An interactive Streamlit app that turns monthly expense CSVs into categorised transactions, budget breakdowns, spend forecasts, and practical saving tips.
+**The problem:** Many people don't know where their monthly money actually goes. This app turns a plain list of transactions into clear categories, totals and saving tips.
 
-<div align="center">
+### How it works
 
-<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-  <img src="4-ai-mini-project/samples/1-preview.png" width="90%" alt="Personal Expense Budget Advisor preview">
-</a>
+1. **Upload:** The user uploads a CSV of monthly expenses, or uses the built-in sample file.
+2. **Categorise:** The AI (`openai/gpt-oss-120b` through the Groq API, using prompt `categorise_v2`) fills only the blank categories. In the sample data, 45 of 63 rows had no category.
+3. **Calculate:** `pandas` computes all totals, shares and the budget gap, so the AI never does the math.
+4. **Advise:** The app gives saving tips based on the actual category totals.
 
-**Python · Streamlit · Pandas · Groq API**
+### What the app shows
 
-<br>
+**Budget check and spending breakdown:** total spend (refunds netted), remaining budget, percentage used, and a category pie chart with a table.
 
-<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-  <img src="https://img.shields.io/badge/OPEN_LIVE_APP-16A34A?style=for-the-badge&logo=streamlit" alt="Live Application">
-</a>
-<a href="4-ai-mini-project/">
-  <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-2563EB?style=for-the-badge&logo=github" alt="Source Code">
-</a>
+![Budget check and spend by category](4-ai-mini-project/samples/2-budget-and-categories.png)
 
-</div>
+**AI budget advice and future spending estimate:** three practical tips, plus a simple run-rate projection for next month.
 
-#### Key Features
+![AI advice and future spending estimate](4-ai-mini-project/samples/3-advice-and-forecast.png)
 
-| Feature | Description |
+**Categorised expense sheet:** every row shows whether its category was `provided` in the CSV or filled in by the `AI`, with a CSV download.
+
+![Categorised expense sheet](4-ai-mini-project/samples/4-categorised-sheet.png)
+
+**Search your expenses:** search by keyword and filter by category, payment mode or date, with a live net total.
+
+![Search expenses](4-ai-mini-project/samples/5-search.png)
+
+### Responsible AI
+
+- Math stays in `pandas`, not in the LLM, to avoid wrong numbers.
+- Each row is labelled `provided` or `AI`, so the user can see what the AI decided.
+- The advice is labelled as general budgeting tips, not financial advice.
+- Users are told not to upload real personal data, account numbers or UPI IDs.
+- The forecast states its assumption: it is a simple run-rate and ignores seasonality and planned expenses.
+
+[Live app](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/) · [Project folder with workflow, prompts, test results and re-test](4-ai-mini-project/) · [Sample input and output](4-ai-mini-project/samples/sample-input-output.md)
+
+---
+
+## What I Learned
+
+| Skill | What I did |
 | :--- | :--- |
-| CSV Upload | Import monthly expense transactions |
-| AI Categorisation | Fill in missing categories using the Groq API (`openai/gpt-oss-120b`) |
-| Budget Analysis | Calculate total spend and remaining budget with Pandas |
-| AI Recommendations | Generate practical saving suggestions based on spending patterns |
-| Forecasting | Estimate end-of-month spending using a simple run-rate |
-| Search & Filter | Filter transactions quickly by keyword or category |
-| CSV Export | Download the categorised transaction sheet |
+| **Prompt Refinement** | Took basic prompts, added clear rules and output formats, and scored the results before and after. |
+| **Debugging AI Code** | Spotted mistakes in AI-generated Python, like a retired Groq model throwing a `404` error, and fixed them. |
+| **Fact-Checking AI Outputs** | Generated a summary, an email and a slide outline, then manually verified dates, numbers and wording. |
+| **Building an AI App** | Combined Python, Streamlit, `pandas` and the Groq API into a usable expense categoriser. |
+| **Testing & Responsible AI** | Ran multiple test inputs, logged failures honestly, and kept math inside `pandas`. |
 
-#### How It Works
+**My main takeaway:** AI is fast at first drafts, but its output must always be checked, and calculations belong in code, not in the model.
 
-```text
-   CSV Upload
-       │
-       ▼
-Data Validation
-       │
-       ▼
- Groq AI Model  ──▶ Categorises missing entries
-       │
-       ▼
- Pandas Engine  ──▶ Deterministic budget & run-rate maths
-       │
-       ▼
-  AI Advisor    ──▶ Saving recommendations
-       │
-       ▼
-Streamlit Dashboard (Charts · Search · Export)
+---
+
+## Explore the Work
+
+| Section | What is inside |
+| :--- | :--- |
+| 📝 [1-prompt-templates](1-prompt-templates/prompts.md) | Five tasks comparing my original weak prompt, improved prompt, and checklist scores. |
+| 🐛 [2-ai-coding](2-ai-coding/) | AI-assisted invoice data extraction app (Python, Streamlit), with development logs and test results. |
+| 📋 [3-productivity](3-productivity/) | One AI-drafted summary, email and slide outline, with notes on what I checked in each. |
+| 💰 [4-ai-mini-project](4-ai-mini-project/) | Problem statement, workflow, prompts, screenshots, test results, improvement re-test, and Responsible AI checks. |
+| 🪞 [5-reflection](5-reflection.md) | What AI handled well, where it struggled, and what I would do differently next time. |
+
+---
+
+## Tools Used
+
+Python · Streamlit · pandas · Groq API · GitHub Pages
+improve this
