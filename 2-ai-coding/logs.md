@@ -73,8 +73,6 @@
 
 **Libraries Used:**
 - PyPDF
-- pdf2image
-- Pillow
 
 **AI Assistance:**
 - Explored PDF text extraction.
