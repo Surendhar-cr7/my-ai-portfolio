@@ -1,21 +1,21 @@
 
 <div align="center">
 
-# ✨ SUR E N D H A R B
+# SURENDHAR B
 
-### GENERATIVE AI DEVELOPER PORTFOLIO
+### AI & PYTHON DEVELOPER
 
-**Building intelligent applications. Exploring AI. Turning ideas into reality.**
+**Generative AI | Python | Prompt Engineering | Application Development**
 
-I develop practical AI-powered applications using Python, Generative AI, and modern development tools.
+Building practical AI solutions through experimentation, development, and continuous learning.
 
 <br>
 
 <a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-  <img src="https://img.shields.io/badge/🌐_VISIT_PORTFOLIO-2563EB?style=for-the-badge" alt="Portfolio">
+  <img src="https://img.shields.io/badge/VISIT_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
 </a>
 <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-  <img src="https://img.shields.io/badge/🚀_LIVE_PROJECT-16A34A?style=for-the-badge" alt="Live Project">
+  <img src="https://img.shields.io/badge/EXPENSE_ADVISOR-16A34A?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Advisor">
 </a>
 <a href="https://github.com/Surendhar-cr7">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github" alt="GitHub">
@@ -27,7 +27,7 @@ I develop practical AI-powered applications using Python, Generative AI, and mod
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white">
 <img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square">
-<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square">
+<img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white">
 
 <br><br>
 
@@ -37,17 +37,17 @@ I develop practical AI-powered applications using Python, Generative AI, and mod
 
 ---
 
-## 👋 About Me
+## 👨‍💻 ABOUT ME
 
 Hi, I'm **Surendhar B**.
 
-I'm passionate about exploring Generative AI and developing practical applications that solve real-world problems.
+I'm passionate about Generative AI, Python development, and building applications that solve practical problems.
 
-My work focuses on combining AI capabilities with reliable programming, structured prompting, and human verification.
+I explore AI-assisted development, improve prompts, debug generated code, and validate outputs through testing and human verification.
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 🧠 AI & Innovation
 
@@ -57,7 +57,7 @@ My work focuses on combining AI capabilities with reliable programming, structur
 - Responsible AI
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### 💻 Development
 
@@ -70,191 +70,202 @@ My work focuses on combining AI capabilities with reliable programming, structur
 </tr>
 </table>
 
-> My philosophy: AI can accelerate development, but human judgement and testing determine the quality of the result.
+> AI accelerates development. Human judgement and testing make it reliable.
 
 ---
 
-# 🚀 FEATURED PROJECTS
+## 🚀 FEATURED PROJECTS
 
-## 01 · Personal Expense Budget Advisor
+### 01. Personal Expense Budget Advisor
 
-<p align="center">
-  <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-    <img src="4-ai-mini-project/samples/1-preview.png" width="100%" alt="Expense Budget Advisor">
-  </a>
-</p>
+**AI-Powered Financial Analysis Application**
 
-**An AI-powered application that transforms expense transactions into organised spending insights and practical budget recommendations.**
+An interactive application that converts expense transactions into organised categories, budget insights, and practical saving recommendations.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white">
-  <img src="https://img.shields.io/badge/Groq_API-F55036">
-</p>
+<div align="center">
 
-### ✨ Key Features
+<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
+  <img src="4-ai-mini-project/samples/1-preview.png" width="90%" alt="Personal Expense Budget Advisor">
+</a>
+
+**PYTHON · STREAMLIT · PANDAS · GROQ API**
+
+<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
+  <img src="https://img.shields.io/badge/OPEN_LIVE_APPLICATION-16A34A?style=for-the-badge&logo=streamlit" alt="Live Application">
+</a>
+<a href="4-ai-mini-project/">
+  <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-2563EB?style=for-the-badge&logo=github" alt="Source Code">
+</a>
+
+</div>
+
+#### ✨ Key Features
 
 | Feature | Description |
 |---|---|
-| 📂 CSV Upload | Import expense transactions |
+| 📂 CSV Upload | Import monthly expense transactions |
 | 🤖 AI Categorisation | Categorise transactions with missing categories |
 | 📊 Budget Analysis | Calculate spending and remaining budget |
-| 💡 Smart Advice | Generate practical saving suggestions |
+| 💡 AI Recommendations | Generate practical saving suggestions |
 | 📈 Forecasting | Estimate future spending using a run-rate |
 | 🔎 Expense Search | Search and filter transactions |
 | 📥 CSV Export | Download categorised expense records |
 
-### ⚙️ How It Works
+#### ⚙️ Application Workflow
 
 ```text
        CSV UPLOAD
             │
             ▼
-    DATA VALIDATION
+     DATA VALIDATION
             │
             ▼
-     GROQ AI MODEL
-   Expense Categorisation
+       GROQ AI MODEL
+      Categorisation
             │
             ▼
-      PANDAS ENGINE
-   Accurate Calculations
+       PANDAS ENGINE
+    Financial Calculations
             │
             ▼
-      AI ADVISOR
-   Saving Recommendations
+         AI ADVISOR
+    Saving Recommendations
             │
             ▼
-    VISUAL DASHBOARD
-   Charts • Reports • Export
+      VISUAL DASHBOARD
+     Charts • Reports • Export
 ```
 
-### 🖼️ Application Gallery
+#### 🖼️ Application Screenshots
 
 <table>
 <tr>
-<td width="50%">
-<img src="4-ai-mini-project/samples/2-budget-and-categories.png" width="100%" alt="Budget Overview">
-<p align="center"><b>📊 Budget Overview</b></p>
+<td width="50%" align="center" valign="top">
+
+**01. Budget Overview**
+
+<img src="4-ai-mini-project/samples/2-budget-and-categories.png" width="100%" alt="Budget overview">
+
 </td>
-<td width="50%">
-<img src="4-ai-mini-project/samples/3-advice-and-forecast.png" width="100%" alt="AI Budget Advice">
-<p align="center"><b>🤖 AI Advice & Forecast</b></p>
+<td width="50%" align="center" valign="top">
+
+**02. AI Advice & Forecast**
+
+<img src="4-ai-mini-project/samples/3-advice-and-forecast.png" width="100%" alt="AI advice and forecast">
+
 </td>
 </tr>
 <tr>
-<td width="50%">
-<img src="4-ai-mini-project/samples/4-categorised-sheet.png" width="100%" alt="Categorised Transactions">
-<p align="center"><b>📋 Transactions</b></p>
+<td width="50%" align="center" valign="top">
+
+**03. Categorised Transactions**
+
+<img src="4-ai-mini-project/samples/4-categorised-sheet.png" width="100%" alt="Categorised transactions">
+
 </td>
-<td width="50%">
-<img src="4-ai-mini-project/samples/5-search.png" width="100%" alt="Expense Search">
-<p align="center"><b>🔎 Expense Search</b></p>
+<td width="50%" align="center" valign="top">
+
+**04. Expense Search**
+
+<img src="4-ai-mini-project/samples/5-search.png" width="100%" alt="Expense search">
+
 </td>
 </tr>
 </table>
 
-### 🛡️ Responsible AI
+#### 🛡️ Responsible AI
 
-- All financial calculations are handled by Python and Pandas.
+- Financial calculations are handled by Python and Pandas.
 - AI-generated categories are distinguishable from user-provided categories.
 - Recommendations are general budgeting suggestions.
-- Users are warned against uploading sensitive personal information.
+- Sensitive personal information should not be uploaded.
 - Forecast assumptions and limitations are communicated.
+
+---
+
+### 02. AI Invoice Data Extraction
+
+**AI-Assisted Document Processing Application**
+
+A Python and Streamlit application exploring invoice processing and structured information extraction.
 
 <div align="center">
 
-<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-  <img src="https://img.shields.io/badge/🚀_OPEN_LIVE_APPLICATION-16A34A?style=for-the-badge">
-</a>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit">
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=flat-square">
 
-<a href="4-ai-mini-project/">
-  <img src="https://img.shields.io/badge/📁_VIEW_SOURCE_CODE-2563EB?style=for-the-badge">
+<br><br>
+
+<a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/">
+  <img src="https://img.shields.io/badge/OPEN_INVOICE_APPLICATION-2563EB?style=for-the-badge&logo=streamlit" alt="Invoice Application">
+</a>
+<a href="2-ai-coding/">
+  <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-181717?style=for-the-badge&logo=github" alt="Source Code">
 </a>
 
 </div>
 
-<sub>Hosted on Streamlit's free tier. Initial loading may take a few seconds.</sub>
-
----
-
-## 02 · AI Invoice Data Extraction
-
-**AI-assisted invoice processing and structured information extraction using Python and Streamlit.**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white">
-  <img src="https://img.shields.io/badge/Generative_AI-7C3AED">
-</p>
-
-### Highlights
+**Highlights**
 
 - AI-assisted invoice processing.
 - Python-based application development.
 - Interactive Streamlit interface.
-- Experimentation with structured AI outputs.
-
-<div align="center">
-
-<a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/">
-  <img src="https://img.shields.io/badge/🚀_OPEN_INVOICE_APPLICATION-2563EB?style=for-the-badge">
-</a>
-
-<a href="2-ai-coding/">
-  <img src="https://img.shields.io/badge/📁_SOURCE_CODE-181717?style=for-the-badge&logo=github">
-</a>
-
-</div>
+- Structured AI-generated outputs.
 
 ---
 
-# 🧰 TECHNOLOGY STACK
+## 🛠️ TECHNOLOGY STACK
 
 <div align="center">
 
-| Technology | Purpose |
+<img src="https://skillicons.dev/icons?i=python,git,github&theme=dark" alt="Technology stack">
+
+<br><br>
+
+| Technology | Application |
 |:---:|:---|
-| <img src="https://skillicons.dev/icons?i=python" width="35"> **Python** | Application development |
-| <img src="https://skillicons.dev/icons?i=git" width="35"> **Git** | Version control |
-| <img src="https://skillicons.dev/icons?i=github" width="35"> **GitHub** | Source management |
-| **Streamlit** | Interactive applications |
-| **Pandas** | Data analysis |
-| **Groq API** | LLM integration |
+| Python | Application development |
+| Streamlit | Interactive web applications |
+| Pandas | Data processing and analysis |
+| Groq API | LLM integration |
+| GitHub | Version control |
+| GitHub Pages | Portfolio hosting |
 
 </div>
 
 ---
 
-# 📚 EXPLORE MY COURSEWORK
+## 📂 EXPLORE MY WORK
 
-| Module | Work |
+| MODULE | DESCRIPTION |
 |:---|:---|
-| 📝 **01 · Prompt Engineering** | [Explore prompts](1-prompt-templates/prompts.md) |
-| 🐛 **02 · AI-Assisted Coding** | [Explore coding work](2-ai-coding/) |
-| 📋 **03 · AI Productivity** | [Explore productivity tasks](3-productivity/) |
-| 💰 **04 · AI Mini-Project** | [Explore expense advisor](4-ai-mini-project/) |
-| 🪞 **05 · Reflection** | [Read my reflection](5-reflection.md) |
+| 📝 **01 · Prompt Engineering** | [Explore Prompts](1-prompt-templates/prompts.md) |
+| 🐛 **02 · AI-Assisted Coding** | [Explore Coding Work](2-ai-coding/) |
+| 📋 **03 · AI Productivity** | [Explore Productivity](3-productivity/) |
+| 💰 **04 · AI Mini-Project** | [Explore Expense Advisor](4-ai-mini-project/) |
+| 🪞 **05 · Reflection** | [Read Reflection](5-reflection.md) |
 
 ---
 
-# 📈 WHAT I'VE LEARNED
+## 📈 WHAT I'VE LEARNED
 
-- **Prompt Engineering:** Writing structured prompts to improve AI outputs.
-- **AI Development:** Using AI tools to accelerate coding while checking generated solutions.
+- **Prompt Engineering:** Creating structured prompts for better AI outputs.
+- **AI Development:** Using AI tools to accelerate development while verifying generated solutions.
 - **Debugging:** Identifying and correcting errors in AI-generated Python code.
-- **Data Processing:** Keeping numerical calculations reliable through Pandas.
-- **Validation:** Checking AI-generated information against actual requirements.
+- **Data Processing:** Using Pandas for reliable calculations.
+- **Testing:** Checking outputs against actual requirements.
 - **Responsible AI:** Understanding privacy, accuracy, and model limitations.
 
-> "Build with AI. Verify with logic. Improve through experimentation."
+<div align="center">
+
+> **Build with AI. Verify with logic. Improve through experimentation.**
+
+</div>
 
 ---
 
-# 🎯 WHAT'S NEXT?
-
-I'm continuing to develop my skills in:
+## 🎯 FUTURE LEARNING GOALS
 
 - Advanced Python development.
 - Generative AI and LLM applications.
@@ -264,26 +275,27 @@ I'm continuing to develop my skills in:
 
 ---
 
-# 🤝 LET'S CONNECT
-
 <div align="center">
 
-### Interested in AI, Python, and building practical applications?
+## 🤝 LET'S CONNECT
+
+**Interested in AI, Python, and building practical applications?**
+
+<br>
 
 <a href="https://github.com/Surendhar-cr7">
-  <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github">
+  <img src="https://img.shields.io/badge/GITHUB-Follow_Me-181717?style=for-the-badge&logo=github" alt="GitHub">
 </a>
-
 <a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome" alt="Portfolio">
 </a>
 
 <br><br>
 
 **THANK YOU FOR VISITING MY PORTFOLIO!**
 
-<sub>Designed with curiosity · Built through experimentation · Improved through learning</sub>
+<sub>Built with curiosity · Developed through experimentation · Improved through learning</sub>
 
-**© 2026 Surendhar B**
+**© 2026 SURENDHAR B**
 
 </div>
