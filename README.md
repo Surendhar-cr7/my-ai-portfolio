@@ -179,5 +179,3 @@ flowchart LR
 ---
 
 <p align="center"><sub>Built by Surendhar B · T.I.M.E. Generative AI Module · General budgeting information only, not financial advice.</sub></p>
-improve high tech and need to be all content good presentation
-see this 
