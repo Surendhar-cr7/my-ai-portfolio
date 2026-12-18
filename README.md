@@ -105,10 +105,17 @@ Each row in the downloaded sheet is marked `provided` or `AI`, so you can always
 | Live AI categorisation, prompt `categorise_v1` | **14 of 14 correct** |
 | Live AI categorisation, prompt `categorise_v2` | **14 of 14 correct** |
 | Sample data | 63 rows, 45 with a blank category (filled by the AI), 2 refunds |
-| End to end, at a ₹30,000 budget | Net spend ₹54,131 is **180.4% used**, with the over-budget warning |
+| Sample month against a ₹5,00,000 budget | Net spend ₹54,131 is **10.8% used**, with ₹4,45,869 left |
+| End-to-end test at a ₹30,000 budget | **180.4% used**, with the over-budget warning |
 
 <p align="center">
-  <img src="assets/budget-meter.svg" alt="Net spend of 54,131 rupees against a 30,000 rupee budget, which is 180.4 percent of the budget." width="100%">
+  <img src="assets/budget-meter.svg" alt="Net spend of 54,131 rupees drawn on one scale against two budgets: 10.8 percent of a 5,00,000 rupee budget, and 180.4 percent of a 30,000 rupee budget." width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/test-log.png" alt="Screenshot of the test log page: 23 passed, 0 failed, run on 2026-12-16, with each offline test marked PASS." width="85%">
+  <br>
+  <sub>The offline test log: 23 passed, 0 failed, run on 2026-12-16.</sub>
 </p>
 
 > **Honest note:** prompt v2 did not score higher than v1, because both already passed all 14 test cases. v2 stays as the default because it states the labelling rules explicitly, not because it was shown to be better. A perfect score on 14 inputs also does not prove accuracy on expenses I have not seen, so a larger, harder test set is the next step.
