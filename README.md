@@ -1,20 +1,24 @@
 <div align="center">
 
-# My AI Portfolio
+<h1>My AI Portfolio</h1>
 
-**Practical generative AI work: prompt refinement, debugging AI-written code, fact-checking AI outputs, and a working AI app.**
+<p><b>Practical generative AI work: prompt refinement, debugging AI-written code, fact-checking AI outputs, and a working AI app.</b></p>
 
-[![Expense Advisor](https://img.shields.io/badge/Live_App-Expense_Budget_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)
-[![Invoice App](https://img.shields.io/badge/Live_App-Invoice_Extraction-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/)
-[![Portfolio Site](https://img.shields.io/badge/Portfolio_Site-GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white)](https://surendhar-cr7.github.io/my-ai-portfolio/)
+<p>
+  <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-Expense_Budget_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Budget Advisor live app"></a>
+  <a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-Invoice_Extraction-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Invoice extraction live app"></a>
+  <a href="https://surendhar-cr7.github.io/my-ai-portfolio/"><img src="https://img.shields.io/badge/Portfolio_Site-GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio site"></a>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![Groq API](https://img.shields.io/badge/Groq_API-F55036)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?logo=github&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Groq_API-F55036" alt="Groq API">
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?logo=github&logoColor=white" alt="GitHub Pages">
+</p>
 
-<sub>The apps are on a free plan, so the first load can take a few seconds to wake up.</sub>
+<p><sub>The apps are on a free plan, so the first load can take a few seconds to wake up.</sub></p>
 
 </div>
 
@@ -22,7 +26,7 @@
 
 ## At a glance
 
-| | |
+| Item | Details |
 | :--- | :--- |
 | **Student** | Surendhar B ([@Surendhar-cr7](https://github.com/Surendhar-cr7)) |
 | **Course / Batch** | T.I.M.E. Generative AI Module, Batch TI10 |
@@ -166,6 +170,4 @@ flowchart LR
 
 ---
 
-<div align="center">
-<sub>Built by Surendhar B · T.I.M.E. Generative AI Module · General budgeting information only, not financial advice.</sub>
-</div>
+<p align="center"><sub>Built by Surendhar B · T.I.M.E. Generative AI Module · General budgeting information only, not financial advice.</sub></p>
