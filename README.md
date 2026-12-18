@@ -1,104 +1,140 @@
-\<div align="center">
+<div align="center">
 
-# SUR​​ENDHAR B | AI ENGINEERING PORTFOLIO
+# SURENDHAR B | AI ENGINEERING PORTFOLIO
 
 ### Building • Testing • Evaluating • Improving Generative AI
 
-Practical Generative AI projects focused on prompt engineering, AI-assisted software development, hallucination evaluation, and real-world application development.
+A practical portfolio showcasing prompt engineering, AI-assisted software development, LLM evaluation, hallucination testing and real-world AI applications.
 
-\<br>
+<br>
 
-\<a href="[https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)">   \<img src="[https://img.shields.io/badge/🚀\_LIVE_APP-Expense_Budget_Advisor-FF4B4B?style=for-the-badge](https://img.shields.io/badge/🚀_LIVE_APP-Expense_Budget_Advisor-FF4B4B?style=for-the-badge)" alt="Expense Budget Advisor"> \</a> \<a href="[https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/](https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/)">   \<img src="[https://img.shields.io/badge/INVOICE_AI-Extraction_App-blue?style=for-the-badge](https://img.shields.io/badge/INVOICE_AI-Extraction_App-blue?style=for-the-badge)" alt="Invoice Extraction"> \</a> \<a href="[https://surendhar-cr7.github.io/my-ai-portfolio/](https://surendhar-cr7.github.io/my-ai-portfolio/)">   \<img src="[https://img.shields.io/badge/PORTFOLIO-GitHub_Pages-222222?style=for-the-badge&logo=github](https://img.shields.io/badge/PORTFOLIO-GitHub_Pages-222222?style=for-the-badge\&logo=github)" alt="Portfolio Website"> \</a>
+<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
+<img src="https://img.shields.io/badge/EXPLORE-Expense_Budget_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Budget Advisor">
+</a>
 
-\<br>\<br>
+<a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/">
+<img src="https://img.shields.io/badge/EXPLORE-Invoice_Extraction-blue?style=for-the-badge&logo=streamlit&logoColor=white" alt="Invoice Extraction">
+</a>
 
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/LLM-Groq_API-F55036?style=flat-square](https://img.shields.io/badge/LLM-Groq_API-F55036?style=flat-square)">
-\<img src="[https://img.shields.io/badge/Testing-Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white](https://img.shields.io/badge/Testing-Pytest-0A9EDC?style=flat-square\&logo=pytest\&logoColor=white)">
-\<img src="[https://img.shields.io/badge/Git-GitHub-181717?style=flat-square&logo=github](https://img.shields.io/badge/Git-GitHub-181717?style=flat-square\&logo=github)">
+<a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
+<img src="https://img.shields.io/badge/VISIT-Portfolio_Website-222222?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio Website">
+</a>
 
-\<br>
+<br><br>
 
-**Student:** Surendhar B
-**Program:** T.I.M.E. Generative AI Module
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/Groq_API-F55036?style=flat-square" alt="Groq API">
+<img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest">
+<img src="https://img.shields.io/badge/Git-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+
+<br><br>
+
+**Student:** Surendhar B  
+**Program:** T.I.M.E. Generative AI Module  
 **Batch:** TI10
 
-\</div>
+</div>
 
 ---
 
-# 01. Overview
+# 01. About This Portfolio
 
 Welcome to my Generative AI portfolio.
 
-This repository documents my practical learning journey in Generative AI, including prompt refinement, AI-assisted coding, debugging, fact-checking, application development, and responsible AI usage.
+This repository documents my practical learning journey in Generative AI, including prompt engineering, AI-assisted coding, debugging, fact-checking, application development and responsible AI practices.
 
-Rather than simply generating content using AI, my approach focuses on:
+My focus is not simply on using AI tools. I aim to understand, test, evaluate and improve the outputs generated by AI systems.
 
-- Understanding how AI-generated outputs work.
-- Testing different prompts and comparing results.
-- Identifying and correcting AI-generated coding errors.
-- Evaluating factual accuracy and hallucinations.
-- Building functional applications using Python and LLM APIs.
-- Verifying outputs through testing and manual checks.
+### What This Portfolio Demonstrates
 
-**My development principle: AI assists the process, but verification determines the result.**
+- Prompt engineering and prompt refinement.
+- AI-assisted software development.
+- Debugging and verification of AI-generated code.
+- LLM comparison and hallucination evaluation.
+- Python-based AI application development.
+- API integration and data processing.
+- Automated testing and responsible AI practices.
+
+**Development philosophy: AI accelerates development, but testing and verification establish reliability.**
 
 ---
 
-# 02. Featured Project
+# 02. Featured Project — Personal Expense Budget Advisor
 
-## Personal Expense Budget Advisor
+An AI-powered expense analysis application that categorises transactions, calculates spending patterns, monitors budgets and provides practical saving suggestions.
 
-An AI-powered expense analysis application that categorises transactions, calculates spending patterns, monitors budgets, and provides practical saving suggestions.
+### Problem Statement
 
-**Problem Statement**
+People often find it difficult to understand where their monthly money goes.
 
-People often find it difficult to understand where their monthly money goes. This application transforms transaction data into meaningful financial summaries and understandable spending insights.
+This application transforms transaction data into meaningful financial summaries, category-wise spending analysis and understandable budgeting insights.
 
 ### Live Application
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/](https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/)">
+<a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
+<img src="https://img.shields.io/badge/LAUNCH_LIVE_APP-Expense_Budget_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Launch Expense Budget Advisor">
+</a>
 
-\<img src="[https://img.shields.io/badge/OPEN_LIVE_APPLICATION-Launch_Expense_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-Launch_Expense_Advisor-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)">
-
-\</a>
-
-\</div>
+</div>
 
 ### Application Preview
 
-\<p align="center">   \<img src="4-ai-mini-project/samples/1-preview\.png" width="90%" alt="Expense Budget Advisor dashboard"> \</p>
+<p align="center">
+<img src="4-ai-mini-project/samples/1-preview.png" width="90%" alt="Expense Budget Advisor dashboard">
+</p>
 
 ### Core Features
 
-| Feature            | Description                                                       |
-| ------------------ | ----------------------------------------------------------------- |
-| CSV Processing     | Upload transaction data or use the sample dataset.                |
-| AI Categorisation  | Automatically categorises transactions with blank categories.     |
-| Budget Monitoring  | Calculates spending, remaining budget and budget utilisation.     |
-| Spending Analysis  | Displays category-wise expenses using charts and tables.          |
-| AI Recommendations | Generates practical saving suggestions.                           |
-| Spending Forecast  | Provides a simple next-month run-rate estimate.                   |
-| Expense Search     | Filters transactions by keyword, category, payment mode and date. |
-| CSV Export         | Downloads the categorised transaction data.                       |
+| Feature | Description |
+|---|---|
+| CSV Processing | Upload transaction data or use the sample dataset. |
+| AI Categorisation | Automatically categorises transactions with blank categories. |
+| Budget Monitoring | Calculates spending, remaining budget and budget utilisation. |
+| Spending Analysis | Displays category-wise expenses through charts and tables. |
+| AI Recommendations | Generates practical saving suggestions. |
+| Spending Forecast | Provides a simple next-month run-rate estimate. |
+| Expense Search | Filters by keyword, category, payment mode and date. |
+| CSV Export | Downloads categorised transaction data. |
 
 ### Feature Screenshots
 
-\<table> \<tr> \<td width="50%"> \<b>Budget Analysis\</b>\<br> \<img src="4-ai-mini-project/samples/2-budget-and-categories.png" width="100%" alt="Budget analysis"> \</td> \<td width="50%"> \<b>AI Recommendations\</b>\<br> \<img src="4-ai-mini-project/samples/3-advice-and-forecast.png" width="100%" alt="AI recommendations"> \</td> \</tr> \<tr> \<td width="50%"> \<b>Expense Categorisation\</b>\<br> \<img src="4-ai-mini-project/samples/4-categorised-sheet.png" width="100%" alt="Categorised expenses"> \</td> \<td width="50%"> \<b>Expense Search\</b>\<br> \<img src="4-ai-mini-project/samples/5-search.png" width="100%" alt="Expense search"> \</td> \</tr> \</table>
+<table>
+<tr>
+<td width="50%">
+<strong>Budget Analysis</strong><br>
+<img src="4-ai-mini-project/samples/2-budget-and-categories.png" width="100%" alt="Budget analysis">
+</td>
+<td width="50%">
+<strong>AI Recommendations</strong><br>
+<img src="4-ai-mini-project/samples/3-advice-and-forecast.png" width="100%" alt="AI recommendations">
+</td>
+</tr>
+<tr>
+<td width="50%">
+<strong>Expense Categorisation</strong><br>
+<img src="4-ai-mini-project/samples/4-categorised-sheet.png" width="100%" alt="Categorised expenses">
+</td>
+<td width="50%">
+<strong>Expense Search</strong><br>
+<img src="4-ai-mini-project/samples/5-search.png" width="100%" alt="Expense search">
+</td>
+</tr>
+</table>
 
 ### Technology Stack
 
-- **Python:** Application logic and data processing.
-- **Streamlit:** Interactive web application.
-- **Pandas:** Data validation, categorisation and financial calculations.
-- **Groq API:** Large Language Model integration.
-- **LLM:** `openai/gpt-oss-120b`
-- **Pytest:** Automated testing.
+| Technology | Purpose |
+|---|---|
+| Python | Application logic and processing |
+| Streamlit | Interactive web interface |
+| Pandas | Data validation and financial calculations |
+| Groq API | Large Language Model integration |
+| GPT-OSS-120B | AI categorisation and recommendations |
+| Pytest | Automated testing |
 
 ---
 
@@ -108,13 +144,15 @@ The application follows a hybrid AI and deterministic processing approach.
 
 The LLM handles language-based categorisation and recommendations, while Python handles numerical calculations.
 
+### Architecture Diagram
+
 ```mermaid
 flowchart TD
     A["User Uploads CSV"] --> B["CSV Validation"]
     B --> C{"Valid Data?"}
 
-    C -->|No| D["Display Validation Error"]
-    C -->|Yes| E["Check Expense Categories"]
+    C -->|No| D["Display Error"]
+    C -->|Yes| E["Check Categories"]
 
     E --> F{"Blank Categories?"}
 
@@ -125,9 +163,10 @@ flowchart TD
 
     H --> I["Calculate Spending Metrics"]
     I --> J["Budget Analysis"]
-    J --> K["AI Saving Recommendations"]
+    J --> K["AI Recommendations"]
 
     K --> L["Streamlit Dashboard"]
+
     L --> M["Charts and Tables"]
     L --> N["CSV Export"]
 ```
@@ -140,38 +179,38 @@ flowchart TD
 4. **Calculation:** Pandas calculates totals, category shares and budget differences.
 5. **Recommendation:** AI generates suggestions based on category-level spending information.
 6. **Visualisation:** Streamlit displays the results through charts, metrics and tables.
-7. **Export:** The user can download the categorised expense data.
+7. **Export:** The user downloads the categorised expense data.
 
 ---
 
 # 04. Testing and Evaluation
 
-Testing is an important part of this project.
+Testing is an important part of the project.
 
 I used offline logic tests and live AI categorisation tests to evaluate the application.
 
 ### Reported Test Results
 
-| Test Category                 |    Result |
-| ----------------------------- | --------: |
-| Offline Logic Tests           | 23 passed |
-| Live AI Tests – categorise_v1 |     14/14 |
-| Live AI Tests – categorise_v2 |     14/14 |
-| Sample Transactions           |        63 |
-| Blank Categories              |        45 |
-| Refund Transactions           |         2 |
+| Test Category | Result |
+|---|---:|
+| Offline Logic Tests | 23 passed |
+| Live AI Tests — categorise_v1 | 14/14 |
+| Live AI Tests — categorise_v2 | 14/14 |
+| Sample Transactions | 63 |
+| Blank Categories | 45 |
+| Refund Transactions | 2 |
 
 ### Sample Financial Evaluation
 
-| Metric             |      Result |
-| ------------------ | ----------: |
-| Total Transactions |          63 |
-| Net Spending       |     ₹54,131 |
-| Monthly Budget     |     ₹30,000 |
-| Budget Utilisation |      180.4% |
-| Budget Status      | Over Budget |
+| Metric | Result |
+|---|---:|
+| Total Transactions | 63 |
+| Net Spending | ₹54,131 |
+| Monthly Budget | ₹30,000 |
+| Budget Utilisation | 180.4% |
+| Budget Status | Over Budget |
 
-*These are the previously recorded test results. They should be rerun against the current source code before being treated as the latest test results.*
+*These are previously recorded results. They should be rerun against the current source code before being presented as the latest test results.*
 
 ### Prompt Comparison
 
@@ -192,83 +231,124 @@ A larger and more challenging evaluation dataset is needed for a meaningful comp
 
 Prompt engineering was used to improve the consistency and structure of AI-generated outputs.
 
-My approach included:
+### My Approach
 
-- Identifying weaknesses in initial prompts.
-- Adding explicit instructions and constraints.
-- Defining expected output formats.
-- Testing prompts against multiple inputs.
-- Comparing outputs and documenting observations.
+- Identify weaknesses in initial prompts.
+- Add explicit instructions and constraints.
+- Define expected output formats.
+- Test prompts against multiple inputs.
+- Compare generated outputs.
+- Document observations and improvements.
 
-The portfolio includes five prompt-engineering exercises.
+The portfolio includes five prompt-engineering exercises comparing original and improved prompts.
 
-**Explore:** `1-prompt-templates/prompts.md`
+**Project File:** `1-prompt-templates/prompts.md`
 
 ---
 
 # 06. AI-Assisted Software Development
 
-I used AI tools as development assistants while building an invoice data extraction application.
+This section documents my experience using AI tools as development assistants.
 
-The development process included:
+I developed an invoice data extraction application with AI assistance.
 
-- Generating initial code.
-- Understanding the generated implementation.
-- Identifying errors.
-- Debugging and modifying the code.
-- Testing application behaviour.
-- Documenting development problems and solutions.
+### Development Process
+
+1. Generate initial code with AI assistance.
+2. Understand the generated implementation.
+3. Identify coding errors and unexpected behaviour.
+4. Debug and modify the code.
+5. Test the application.
+6. Document problems and solutions.
 
 AI-generated code was treated as a starting point rather than automatically accepted as correct.
 
-**Explore:** `2-ai-coding/`
+### Application
 
-**Live Application:** [Invoice Extraction App](https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/)
+<a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/">Invoice Extraction — Live Application</a>
+
+**Project Folder:** `2-ai-coding/`
 
 ---
 
-# 07. Productivity and Fact-Checking
+# 07. GenAI Hallucination Tester & Tool Comparison
+
+An experimental project focused on evaluating Generative AI outputs and comparing different AI tools.
+
+### Objective
+
+LLMs can generate convincing answers that may contain incorrect or unsupported information.
+
+This project explores how different AI tools respond to evaluation questions and how their outputs can be compared.
+
+### Evaluation Focus
+
+- Compare responses from different AI tools.
+- Examine factual accuracy.
+- Identify potentially unsupported claims.
+- Evaluate prompt behaviour.
+- Record response latency and token usage where available.
+- Analyse differences between model outputs.
+
+### Project Repository
+
+<div align="center">
+
+<a href="https://github.com/Surendhar-cr7/tool-comparison-and-hallucination">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-GenAI_Hallucination_Tester-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Hallucination Tester">
+</a>
+
+</div>
+
+**Important:** An LLM-based evaluator can also make mistakes. Its verdict should not be treated as ground truth without independent verification.
+
+---
+
+# 08. Productivity and Fact-Checking
 
 This section demonstrates how Generative AI can assist with everyday productivity tasks.
 
-Three examples were created using the Expense Budget Advisor project as source material:
+Three examples were created using the Expense Budget Advisor project as source material.
 
-| Example                    | Verification                              |
-| -------------------------- | ----------------------------------------- |
-| AI-generated Summary       | Checked against project documentation     |
-| AI-generated Email         | Reviewed for factual accuracy and wording |
-| AI-generated Slide Outline | Checked against project information       |
+| Example | Verification |
+|---|---|
+| AI-generated Summary | Checked against project documentation |
+| AI-generated Email | Reviewed for factual accuracy and wording |
+| AI-generated Slide Outline | Checked against project information |
 
 The purpose was to understand how AI can improve productivity while maintaining human verification.
 
-**Explore:** `3-productivity/`
+**Project Folder:** `3-productivity/`
 
 ---
 
-# 08. Responsible AI and Reliability
+# 09. Responsible AI and Reliability
 
-Responsible AI practices were considered throughout the project.
+Responsible AI practices were considered throughout the projects.
 
-| Area                 | Implementation                                                                        |
-| -------------------- | ------------------------------------------------------------------------------------- |
-| Numerical Accuracy   | Financial calculations are performed using Pandas.                                    |
-| AI Transparency      | Transactions are identified as user-provided or AI-categorised.                       |
-| Data Privacy         | Users are advised not to upload sensitive personal information.                       |
-| Output Verification  | AI-generated results are checked against expected outputs.                            |
-| Forecast Limitations | The forecast uses a simple run-rate assumption.                                       |
-| Financial Advice     | Recommendations are general budgeting suggestions, not professional financial advice. |
+| Area | Implementation |
+|---|---|
+| Numerical Accuracy | Financial calculations are performed using Pandas. |
+| AI Transparency | Transactions are identified as user-provided or AI-categorised. |
+| Data Privacy | Users are advised not to upload sensitive personal information. |
+| Output Verification | AI-generated results are checked against expected outputs. |
+| Forecast Limitations | Forecasting uses a simple run-rate assumption. |
+| Financial Advice | Recommendations are general budgeting suggestions, not professional financial advice. |
 
-### Important Limitations
+### Known Limitations
 
 - AI categorisation can produce incorrect labels.
 - AI recommendations may not suit every user's financial situation.
 - The forecast does not account for seasonality or planned expenses.
 - Results depend on the quality of uploaded transaction data.
 - API availability and rate limits may affect live application functionality.
+- LLM evaluation results require independent verification.
 
 ---
 
-# 09. Repository Structure
+# 10. Repository Structure
+
+The portfolio is organised into separate sections for different learning activities.
 
 ```text
 my-ai-portfolio/
@@ -292,77 +372,102 @@ my-ai-portfolio/
 │   └── README.md
 │
 ├── 5-reflection.md
+│
 ├── index.html
+│
 └── README.md
 ```
 
-*This is a representative structure; adjust it to match the actual repository directories.*
+*Verify this representative structure against the actual repository before publishing.*
 
 ---
 
-# 10. Skills Developed
+# 11. Technical Skills Developed
 
-| Skill                 | Practical Application                         |
-| --------------------- | --------------------------------------------- |
-| Python Programming    | Application development and data processing   |
-| Prompt Engineering    | Improving and evaluating LLM prompts          |
-| API Integration       | Connecting applications to Groq               |
-| Data Analysis         | Processing transaction data using Pandas      |
-| Streamlit Development | Building interactive applications             |
-| Debugging             | Identifying and correcting software issues    |
-| Software Testing      | Writing and executing automated tests         |
-| Responsible AI        | Understanding AI limitations and verification |
+| Skill | Practical Application |
+|---|---|
+| Python Programming | Application development and data processing |
+| Prompt Engineering | Improving and evaluating LLM prompts |
+| API Integration | Connecting applications to Groq |
+| Data Analysis | Processing transaction data using Pandas |
+| Streamlit Development | Building interactive applications |
+| Debugging | Identifying and correcting software issues |
+| Software Testing | Writing and executing automated tests |
+| LLM Evaluation | Comparing AI-generated responses |
+| Responsible AI | Understanding AI limitations and verification |
+| Git and GitHub | Version control and project documentation |
 
 ---
 
-# 11. Future Development Roadmap
+# 12. Future Development Roadmap
 
-The following improvements are planned:
+The following improvements are planned.
+
+### Expense Budget Advisor
 
 - [ ] Expand the categorisation benchmark to 30+ challenging transactions.
 - [ ] Add custom expense categories.
 - [ ] Implement per-category budget limits.
 - [ ] Support multi-month expense analysis.
 - [ ] Introduce persistent database storage.
-- [ ] Improve error handling and API retry mechanisms.
+- [ ] Improve API retry mechanisms and error handling.
+
+### Hallucination Tester
+
+- [ ] Expand the evaluation dataset.
+- [ ] Introduce reference-based factual verification.
+- [ ] Add source and evidence checking.
+- [ ] Implement standard evaluation metrics where appropriate.
+- [ ] Improve model comparison and reporting.
+
+### Portfolio and Engineering
+
 - [ ] Add CI/CD using GitHub Actions.
-- [ ] Improve application security and validation.
-- [ ] Add more comprehensive automated tests.
+- [ ] Improve automated testing.
+- [ ] Add technical architecture diagrams.
+- [ ] Improve project demonstrations.
+- [ ] Expand documentation.
 
 ---
 
-# 12. Explore My Other Projects
+# 13. Explore My Other Projects
 
-I am also exploring AI reliability and tool evaluation.
+My work is organised across three main repositories.
 
-| Project                                                                                          | Description                                   |
-| ------------------------------------------------------------------------------------------------ | --------------------------------------------- |
-| [Expense Budget Advisor](https://github.com/Surendhar-cr7/github-template-kit---44130475-)       | AI-powered expense analysis and budgeting     |
-| [GenAI Hallucination Tester](https://github.com/Surendhar-cr7/tool-comparison-and-hallucination) | LLM comparison and hallucination evaluation   |
-| [My AI Portfolio](https://github.com/Surendhar-cr7/my-ai-portfolio)                              | Documentation of practical Generative AI work |
+| Project | Description | Repository |
+|---|---|---|
+| Personal Expense Budget Advisor | AI-powered expense analysis and budgeting | [View Repository](https://github.com/Surendhar-cr7/github-template-kit---44130475-) |
+| My AI Portfolio | Documentation of practical Generative AI work | [View Repository](https://github.com/Surendhar-cr7/my-ai-portfolio) |
+| GenAI Hallucination Tester | LLM comparison and hallucination evaluation | [View Repository](https://github.com/Surendhar-cr7/tool-comparison-and-hallucination) |
 
 ---
 
-# 13. Learning Reflection
+# 14. Learning Reflection
 
 This portfolio helped me understand that building with Generative AI involves much more than writing prompts.
 
-I learned how to integrate LLM APIs, develop applications, debug AI-assisted code, evaluate outputs and identify the limitations of AI-generated information.
+Through these projects, I explored API integration, Python application development, AI-assisted debugging, prompt refinement, software testing and evaluation of AI-generated information.
 
-One of my most important takeaways is that **AI can accelerate development, but testing, critical thinking and human verification remain essential.**
+I also learned that AI-generated outputs should not be accepted without checking their accuracy and reliability.
+
+My biggest takeaway is that **AI can accelerate development, but testing, critical thinking and human verification remain essential.**
 
 ---
 
-\<div align="center">
+<div align="center">
 
-## Built with curiosity. Tested with logic. Improved through learning.
+## BUILT WITH CURIOSITY. TESTED WITH LOGIC. IMPROVED THROUGH LEARNING.
 
 **Surendhar B**
 
 T.I.M.E. Generative AI Module | Batch TI10
 
-[GitHub Profile](https://github.com/Surendhar-cr7) · [Portfolio Website](https://surendhar-cr7.github.io/my-ai-portfolio/)
+<a href="https://github.com/Surendhar-cr7">GitHub Profile</a>
+&nbsp; • &nbsp;
+<a href="https://surendhar-cr7.github.io/my-ai-portfolio/">Portfolio Website</a>
 
-\<sub>Educational and demonstration projects. AI-generated outputs may require independent verification.\</sub>
+<br><br>
 
-\</div>
+<sub>Educational and demonstration projects. AI-generated outputs may require independent verification.</sub>
+
+</div>
