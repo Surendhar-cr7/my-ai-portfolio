@@ -1,104 +1,90 @@
 <div align="center">
 
-<!-- Animated Tech Header -->
-<a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=32&pause=1200&color=F55036¢er=true&vCenter=true&width=700&lines=MY+AI+PORTFOLIO;Applied+Generative+AI+Engineering;Deterministic+Code+%2B+LLM+Guardrails" alt="Typing SVG" />
-</a>
+<h1>My AI Portfolio</h1>
 
-<p><b>Practical generative AI work: prompt refinement, debugging AI-written code, fact-checking AI outputs, and a deployed full-stack AI app.</b></p>
+<p><b>Practical generative AI work: prompt refinement, debugging AI-written code, fact-checking AI outputs, and a working AI app.</b></p>
 
-<!-- Primary Live Launch Buttons -->
 <p>
-  <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/">
-    <img src="https://img.shields.io/badge/▶_LAUNCH_APP-Expense_Budget_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Budget Advisor live app">
-  </a>
-  <a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/">
-    <img src="https://img.shields.io/badge/▶_LAUNCH_APP-Invoice_Extraction-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Invoice extraction live app">
-  </a>
-  <a href="https://surendhar-cr7.github.io/my-ai-portfolio/">
-    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-GitHub_Pages-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio site">
-  </a>
+  <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-Expense_Budget_Advisor-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Expense Budget Advisor live app"></a>
+  <a href="https://my-ai-portfolio-adjepym3ewg2zoxsrpa26j.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-Invoice_Extraction-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Invoice extraction live app"></a>
+  <a href="https://surendhar-cr7.github.io/my-ai-portfolio/"><img src="https://img.shields.io/badge/Portfolio_Site-GitHub_Pages-222222?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio site"></a>
 </p>
 
-<!-- Tech Stack & Key Metrics Strip -->
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit">
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas">
-  <img src="https://img.shields.io/badge/Groq_API-openai%2Fgpt--oss--120b-F55036?style=flat-square" alt="Groq API">
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
-  <img src="https://img.shields.io/badge/Unit_Tests-23%2F23_Passed-2EA043?style=flat-square" alt="23 Passed">
-  <img src="https://img.shields.io/badge/Live_Eval-14%2F14_Passed-1F6FEB?style=flat-square" alt="14/14 Live Eval">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
+  <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas">
+  <img src="https://img.shields.io/badge/Groq_API-F55036" alt="Groq API">
+  <img src="https://img.shields.io/badge/GitHub_Pages-222222?logo=github&logoColor=white" alt="GitHub Pages">
 </p>
 
-<p><sub>⚡ Apps run on Streamlit Community Cloud (free tier) — first cold start may take a few seconds to wake up.</sub></p>
+<p><sub>The apps are on a free plan, so the first load can take a few seconds to wake up.</sub></p>
 
 </div>
 
 ---
 
-## 01 · At a Glance
+## At a glance
 
-| Specification | Details |
+| Item | Details |
 | :--- | :--- |
-| **Student / Developer** | **Surendhar B** ([@Surendhar-cr7](https://github.com/Surendhar-cr7)) |
-| **Course / Batch** | T.I.M.E. Generative AI Module · **Batch TI10** |
-| **Main Project** | Personal Expense Budget Advisor (mini-project `AI-07`) |
-| **Stack** | Python · Streamlit · `pandas` · Groq API (`openai/gpt-oss-120b`) · GitHub Pages |
-| **How I Used AI** | AI tools (including Claude) as a helper. I tested, debugged, and verified every output myself. |
+| **Student** | Surendhar B ([@Surendhar-cr7](https://github.com/Surendhar-cr7)) |
+| **Course / Batch** | T.I.M.E. Generative AI Module, Batch TI10 |
+| **Main project** | Personal Expense Budget Advisor (mini-project AI-07) |
+| **Stack** | Python, Streamlit, pandas, Groq API (`openai/gpt-oss-120b`), GitHub Pages |
+| **How I used AI** | AI tools (including Claude) as a helper. I tested, debugged and verified every output myself. |
 
-### Navigation
+## Contents
 
-<p align="center">
-  <a href="#02--featured-project-personal-expense-budget-advisor"><b>Featured Project</b></a> ·
-  <a href="#03--results--benchmarks"><b>Results</b></a> ·
-  <a href="#04--how-it-works-architecture"><b>How It Works</b></a> ·
-  <a href="#05--responsible-ai--guardrails"><b>Responsible AI</b></a> ·
-  <a href="#06--what-i-learned"><b>What I Learned</b></a> ·
-  <a href="#07--explore-the-work"><b>Explore the Work</b></a> ·
-  <a href="#08--what-i-would-improve-next"><b>Next Steps</b></a>
-</p>
+
+1. [Featured project](#featured-project-personal-expense-budget-advisor)
+2. [Results](#results)
+3. [How it works](#how-it-works)
+4. [Responsible AI](#responsible-ai)
+5. [What I learned](#what-i-learned)
+6. [Explore the work](#explore-the-work)
+7. [What I would improve next](#what-i-would-improve-next)
 
 ---
 
-## 02 · Featured Project: Personal Expense Budget Advisor
+## Featured project: Personal Expense Budget Advisor
 
-> **The Problem:** Many people don't know where their monthly money actually goes. This app turns a plain list of transactions into clear categories, deterministic totals, and practical saving tips.
+**The problem:** Many people don't know where their monthly money actually goes. This app turns a plain list of transactions into clear categories, totals and saving tips.
 
 <p align="center">
-  <img src="4-ai-mini-project/samples/1-preview.png" alt="Preview of uploaded expenses" width="88%">
+  <img src="4-ai-mini-project/samples/1-preview.png" alt="Preview of uploaded expenses" width="85%">
 </p>
 
 <p align="center">
-  <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/"><b>↗ Try the live app</b></a>   |  
-  <a href="4-ai-mini-project/"><b>📁 Project folder (workflow, prompts, tests)</b></a>   |  
-  <a href="4-ai-mini-project/samples/sample-input-output.md"><b>📄 Sample input and output</b></a>
+  <a href="https://jsx8ahcxgnqvehw6wc6sk8.streamlit.app/"><b>Try the live app</b></a> &nbsp;·&nbsp;
+  <a href="4-ai-mini-project/">Project folder (workflow, prompts, tests)</a> &nbsp;·&nbsp;
+  <a href="4-ai-mini-project/samples/sample-input-output.md">Sample input and output</a>
 </p>
 
-### What the App Shows
+### What the app shows
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>📊 Budget check and spending breakdown</b><br>
-      <sub>Total spend (refunds netted), remaining budget, percentage used, and a category pie chart with a table.</sub><br><br>
+      <b>Budget check and spending breakdown</b><br>
+      Total spend (refunds netted), remaining budget, percentage used, and a category pie chart with a table.<br><br>
       <img src="4-ai-mini-project/samples/2-budget-and-categories.png" alt="Budget check and spend by category">
     </td>
     <td width="50%" valign="top">
-      <b>💡 AI advice and next-month estimate</b><br>
-      <sub>Three practical tips, plus a simple run-rate projection for next month.</sub><br><br>
+      <b>AI advice and next-month estimate</b><br>
+      Three practical tips, plus a simple run-rate projection for next month.<br><br>
       <img src="4-ai-mini-project/samples/3-advice-and-forecast.png" alt="AI advice and future spending estimate">
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <b>🏷️ Categorised expense sheet</b><br>
-      <sub>Every row shows whether its category was <code>provided</code> in the CSV or filled in by the <code>AI</code>, with a CSV download.</sub><br><br>
+      <b>Categorised expense sheet</b><br>
+      Every row shows whether its category was <code>provided</code> in the CSV or filled in by the <code>AI</code>, with a CSV download.<br><br>
       <img src="4-ai-mini-project/samples/4-categorised-sheet.png" alt="Categorised expense sheet">
     </td>
     <td width="50%" valign="top">
-      <b>🔍 Search your expenses</b><br>
-      <sub>Search by keyword and filter by category, payment mode or date, with a live net total.</sub><br><br>
+      <b>Search your expenses</b><br>
+      Search by keyword and filter by category, payment mode or date, with a live net total.<br><br>
       <img src="4-ai-mini-project/samples/5-search.png" alt="Search expenses">
     </td>
   </tr>
@@ -106,58 +92,86 @@
 
 ---
 
-## 03 · Results & Benchmarks
-
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <h3>23 / 23</h3>
-      <sub>Offline Logic Tests<br>(0 Failed · No API)</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>14 / 14</h3>
-      <sub>Live Categorisation<br>(<code>categorise_v1</code>)</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>14 / 14</h3>
-      <sub>Live Categorisation<br>(<code>categorise_v2</code>)</sub>
-    </td>
-    <td align="center" width="25%">
-      <h3>180.4%</h3>
-      <sub>Sample Budget Used<br>(₹54,131 / ₹30,000)</sub>
-    </td>
-  </tr>
-</table>
+## Results
 
 | Check | Result |
 | :--- | :--- |
-| **Offline logic tests (no API)** | **23 passed, 0 failed** |
-| **Live AI categorisation tests, prompt `categorise_v1`** | **14 / 14** |
-| **Live AI categorisation tests, prompt `categorise_v2`** | **14 / 14** |
-| **Sample data** | 63 rows, 45 with a blank category (filled by the AI), 2 refunds |
-| **End-to-end on the sample** | Net spend ₹54,131 against a ₹30,000 budget shows **180.4% used** and the over-budget warning |
+| Offline logic tests (no API) | **23 passed, 0 failed** |
+| Live AI categorisation tests, prompt `categorise_v1` | **14 / 14** |
+| Live AI categorisation tests, prompt `categorise_v2` | **14 / 14** |
+| Sample data | 63 rows, 45 with a blank category (filled by the AI), 2 refunds |
+| End-to-end on the sample | Net spend ₹54,131 against a ₹30,000 budget shows **180.4% used** and the over-budget warning |
 
-> **Honest Note:** `v2` did not score higher than `v1`, because both already passed all 14 test cases. `v2` stays as the default because it states the labelling rules explicitly, not because it was proven better. A larger, harder test set is the next step.
+> **Honest note:** v2 did not score higher than v1, because both already passed all 14 test cases. v2 stays as the default because it states the labelling rules explicitly, not because it was proven better. A larger, harder test set is the next step.
 
 ---
 
-## 04 · How It Works (Architecture)
+## How it works
 
 ```mermaid
 flowchart LR
     A[Upload CSV] --> B[Validate with pandas]
-    B -->|invalid| X[Clear Error Message]
+    B -->|invalid| X[Clear error message]
     B --> C{Blank categories?}
-    C -->|yes| D[AI categorises blank rows only<br/>openai/gpt-oss-120b]
+    C -->|yes| D[AI categorises blank rows only]
     C -->|no| E
-    D --> E[pandas Engine<br/>totals · shares · budget gap]
-    E --> F[AI writes advice<br/>category totals only]
-    F --> G[Streamlit Dashboard<br/>metrics · charts · advice · download · search]
+    D --> E[pandas: totals, shares, budget gap]
+    E --> F[AI writes advice from category totals only]
+    F --> G[Dashboard: metrics, charts, advice, download, search]
+```
 
-    style A fill:#1f2937,stroke:#60a5fa,color:#fff
-    style B fill:#1f2937,stroke:#818cf8,color:#fff
-    style X fill:#450a0a,stroke:#ef4444,color:#fff
-    style D fill:#31102e,stroke:#f472b6,color:#fff
-    style E fill:#052e16,stroke:#34d399,color:#fff
-    style F fill:#31102e,stroke:#f472b6,color:#fff
-    style G fill:#1e1b4b,stroke:#a78bfa,color:#fff
+
+1. **Upload:** The user uploads a CSV of monthly expenses, or uses the built-in sample file.
+2. **Categorise:** The AI (`openai/gpt-oss-120b` through the Groq API, prompt `categorise_v2`) fills only the blank categories.
+3. **Calculate:** `pandas` computes all totals, shares and the budget gap, so the AI never does the math.
+4. **Advise:** The app gives saving tips based on the actual category totals.
+
+---
+
+## Responsible AI
+
+
+- **Math stays in `pandas`,** not in the LLM, to avoid wrong numbers.
+- **Every row is labelled** `provided` or `AI`, so the user can see what the AI decided.
+- **Advice is general budgeting tips,** not financial advice, and is labelled that way.
+- **Privacy:** users are told not to upload real personal data, account numbers or UPI IDs.
+- **The forecast states its assumption:** it is a simple run-rate and ignores seasonality and planned expenses.
+
+---
+
+## What I learned
+
+| Skill | What I did |
+| :--- | :--- |
+| **Prompt Refinement** | Took basic prompts, added clear rules and output formats, and scored the results before and after. |
+| **Debugging AI Code** | Built an invoice data extraction app with AI help, documented the problems and fixes in the logs, and fixed a retired Groq model returning a `404` in the expense app. |
+| **Fact-Checking AI Outputs** | Generated a summary, an email and a slide outline, then manually verified dates, numbers and wording. |
+| **Building an AI App** | Combined Python, Streamlit, `pandas` and the Groq API into a usable expense categoriser. |
+| **Testing & Responsible AI** | Ran multiple test inputs, logged failures honestly, and kept math inside `pandas`. |
+
+> **Main takeaway:** AI is fast at first drafts, but its output must always be checked, and calculations belong in code, not in the model.
+
+---
+
+## Explore the work
+
+| Section | What is inside |
+| :--- | :--- |
+| 📝 [1-prompt-templates](1-prompt-templates/prompts.md) | Five tasks comparing my original weak prompt, improved prompt, and checklist scores. |
+| 🐛 [2-ai-coding](2-ai-coding/) | AI-assisted invoice data extraction app (Python, Streamlit), with development logs and test results. |
+| 📋 [3-productivity](3-productivity/) | One AI-drafted summary, email and slide outline, with notes on what I checked in each. |
+| 💰 [4-ai-mini-project](4-ai-mini-project/) | Problem statement, workflow, prompts, screenshots, test results, improvement re-test, and Responsible AI checks. |
+| 🪞 [5-reflection](5-reflection.md) | What AI handled well, where it struggled, and what I would do differently next time. |
+
+---
+
+## What I would improve next
+
+
+- Build a larger, harder categorisation test set (30+ tricky expenses) to see whether `categorise_v1` and `categorise_v2` actually differ.
+- Add custom categories and per-category budgets.
+- Support multi-month uploads for trend analysis.
+
+---
+
+<p align="center"><sub>Built by Surendhar B · T.I.M.E. Generative AI Module · General budgeting information only, not financial advice.</sub></p>
